@@ -1,106 +1,190 @@
+import os
 import socket
+import time
+from collections import deque
 from datetime import datetime
-from protocol import MessageType, encode_message, decode_message
+from protocol import MessageType as M, encode_message, decode_message, fragment_message, reassemble_fragments
 
-IP, PORT = "127.0.0.1", 5000
-TOTAL_TASKS = 1000
-TOTAL_WORKERS = 4
+TOTAL_TASKS, TOTAL_WORKERS = 1000, 4
+TIMEOUT = 5
 
+sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+sock.bind((os.getenv("RJDAP_BIND_IP", "127.0.0.1"),
+           int(os.getenv("RJDAP_SERVER_PORT", 5000))))
+sock.settimeout(0.2)
+
+workers, busy, running, results = {}, {}, {}, {}
+attempts, previous, fragments = {}, {}, {}
+queue = deque(range(1, TOTAL_TASKS + 1))
+reassigned = duplicates = 0
+start = None
 logfile = open("server.log", "w")
 
 
-def log(message):
-    timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S.%f")[:-3]
-    line = f"[{timestamp}] [Server] {message}"
-    print(line)
+def log(text):
+    line = f"[{datetime.now():%Y-%m-%d %H:%M:%S.%f}] [Server] {text}"
+    print(line, flush=True)
     logfile.write(line + "\n")
     logfile.flush()
 
 
-sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
-sock.bind((IP, PORT))
-sock.settimeout(30)
-
-workers = {}      
-results = {}     
-next_task = 1
+def send(kind, task, wid, attempt=1, data=b""):
+    packet = encode_message(kind, task, wid, attempt, data)
+    sock.sendto(packet, workers[wid]["addr"])
+    log(f"SEND {kind.name} task={task} worker={wid} attempt={attempt} bytes={len(packet)} dest={workers[wid]['addr']}")
 
 
-def send(message_type, task_id, worker_id, payload=b""):
-    message = encode_message(message_type, task_id, worker_id, 1, payload)
-    sock.sendto(message, workers[worker_id])
-    log(f"SEND {message_type.name} task={task_id} worker={worker_id}")
+def dispatch():
+    global reassigned
+    active = [w for w in workers if workers[w]["active"]]
+    for wid in active:
+        if wid in busy or not queue:
+            continue
+        task = next((t for t in queue if previous.get(t) != wid), None)
+        if task is None:
+            if len(active) > 1:
+                continue
+            task = queue[0]
+
+        queue.remove(task)
+        attempt = attempts.get(task, 0) + 1
+        attempts[task] = attempt
+        busy[wid] = task
+        running[task] = (wid, time.monotonic())
+
+        if attempt > 1:
+            reassigned += 1
+            log(f"TASK_REASSIGNED task={task} worker={wid} attempt={attempt}")
+
+        for packet in fragment_message(
+            M.TASK_DISPATCH, task, wid, attempt,
+            f"{task}:{task * 2}".encode()
+        ):
+            sock.sendto(packet, workers[wid]["addr"])
+            log(f"SEND TASK_DISPATCH task={task} worker={wid} attempt={attempt} bytes={len(packet)} dest={workers[wid]['addr']}")
 
 
-def give_task(worker_id):
-    global next_task
-    if next_task <= TOTAL_TASKS:
-        payload = f"{next_task}:{next_task * 2}".encode()   
-        send(MessageType.TASK_DISPATCH, next_task, worker_id, payload)
-        next_task += 1
+def check_timeouts():
+    now = time.monotonic()
+    for wid, worker in workers.items():
+        if worker["active"] and now - worker["seen"] >= TIMEOUT:
+            worker["active"] = False
+            log(f"WORKER_INACTIVE worker={wid}")
+
+    for task, (wid, sent) in list(running.items()):
+        if not workers[wid]["active"] or now - sent >= TIMEOUT:
+            del running[task]
+            busy.pop(wid, None)
+            previous[task] = wid
+            queue.appendleft(task)
+            log(f"TASK_TIMEOUT task={task} worker={wid}")
+
+
+def complete(task, wid, attempt, data):
+    global duplicates
+    if task in results:
+        duplicates += 1
+        log(f"DUPLICATE_RESULT_DROPPED task={task}")
+        send(M.ACK_RESULT, task, wid, attempt)
+        return
+
+    if task not in running or attempt > attempts[task]:
+        return
+
+    try:
+        correct = int(data.decode()) == task * 3
+    except (ValueError, UnicodeDecodeError):
+        correct = False
+    if not correct:
+        log(f"INVALID_RESULT task={task}")
+        return
+
+    results[task] = task * 3
+    owner = running.pop(task)[0]
+    busy.pop(owner, None)
+    log(f"Task {task} done ({len(results)}/{TOTAL_TASKS})")
+    send(M.ACK_RESULT, task, wid, attempt)
 
 
 log(f"Server started, waiting for {TOTAL_WORKERS} workers...")
-start_time = datetime.now()
 
 try:
     while len(results) < TOTAL_TASKS:
         try:
-            data, address = sock.recvfrom(2048)
-        except ConnectionResetError:     
+            packet, addr = sock.recvfrom(2048)
+        except socket.timeout:
+            packet = None
+        except ConnectionResetError:
             continue
 
-        try:
-            message_type, task_id, worker_id, attempt_num, payload = decode_message(data)
-        except ValueError as e:
-            log(f"Invalid message: {e}")
-            continue
-
-        log(f"RECV {message_type.name} task={task_id} worker={worker_id}")
-
-        if message_type == MessageType.WORKER_JOIN:
-            if worker_id <= 0 or worker_id in workers or len(workers) >= TOTAL_WORKERS:
-                log("Join rejected (invalid ID, duplicate, or server full)")
+        now = time.monotonic()
+        if packet:
+            log(f"RECV datagram bytes={len(packet)} src={addr}")
+            try:
+                kind, task, wid, attempt, data = decode_message(packet)
+            except ValueError as error:
+                log(f"INVALID_PACKET {error}")
                 continue
 
-            workers[worker_id] = address
-            log(f"Worker {worker_id} registered: {address}")
+            log(f"DECODE {kind.name} task={task} worker={wid} attempt={attempt}")
+            if kind == M.WORKER_JOIN and 1 <= wid <= TOTAL_WORKERS:
+                if wid not in workers or not workers[wid]["active"]:
+                    workers[wid] = {"addr": addr, "seen": now, "active": True}
+                    log(f"Worker {wid} registered: {addr}")
+                elif workers[wid]["addr"] == addr:
+                    workers[wid]["seen"] = now
 
-            if len(workers) == TOTAL_WORKERS:          
-                log("All workers registered, starting tasks")
-                start_time = datetime.now()
-                for wid in workers:
-                    give_task(wid)
+                if len(workers) == TOTAL_WORKERS and start is None:
+                    start = time.monotonic()
+                    log("All workers registered, starting tasks")
 
-        elif message_type == MessageType.TASK_RESULT:
-            if worker_id not in workers:
-                log("Result from unknown worker")
-                continue
+            elif wid in workers and workers[wid]["addr"] == addr:
+                workers[wid]["seen"] = now
+                workers[wid]["active"] = True
 
-            if task_id not in results:
-                try:
-                    results[task_id] = int(payload.decode())
-                except (ValueError, UnicodeDecodeError):
-                    log("Invalid result payload")
-                    continue
-                log(f"Task {task_id} done ({len(results)}/{TOTAL_TASKS})")
-                send(MessageType.ACK_RESULT, task_id, worker_id)
-                give_task(worker_id)
-            else:
-                log(f"Duplicate result for Task {task_id}")
-                send(MessageType.ACK_RESULT, task_id, worker_id)
+                if kind == M.TASK_RESULT:
+                    if task in results:
+                        complete(task, wid, attempt, b"")
+                        continue
+                    if len(data) < 4:
+                        continue
 
-    seconds = (datetime.now() - start_time).total_seconds()
-    log(f"All {TOTAL_TASKS} tasks completed in {seconds:.2f}s")
+                    index = int.from_bytes(data[:2], "big")
+                    total = int.from_bytes(data[2:4], "big")
+                    if not total or index >= total:
+                        continue
 
-except socket.timeout:
-    log("Timeout: no packets received")
+                    key = (task, wid, attempt)
+                    entry = fragments.setdefault(key, {"parts": {}, "time": now})
+                    entry["parts"][index] = packet
+
+                    if len(entry["parts"]) == total:
+                        try:
+                            payload = reassemble_fragments(list(entry["parts"].values()))
+                            complete(task, wid, attempt, payload)
+                        except ValueError:
+                            log(f"INVALID_FRAGMENTS task={task}")
+                        del fragments[key]
+
+        if start is not None:
+            check_timeouts()
+            dispatch()
+
+        for key, entry in list(fragments.items()):
+            if now - entry["time"] > 10:
+                del fragments[key]
+
+    log(f"All {TOTAL_TASKS} tasks completed in {time.monotonic() - start:.2f}s")
+    log(f"reassigned_task_count={reassigned}")
+    log(f"duplicate_results_dropped={duplicates}")
 
 except KeyboardInterrupt:
     log("Server interrupted")
 
 finally:
-    for address in workers.values():
-        sock.sendto(b"STOP", address)         
+    for worker in workers.values():
+        for _ in range(3):
+            sock.sendto(b"STOP", worker["addr"])
+            log(f"SEND STOP bytes=4 dest={worker['addr']}")
     sock.close()
-    log("Server stopped")
+    logfile.close()
