@@ -213,7 +213,7 @@ Trade-off: retransmissions, heartbeat traffic and reassignment timers add overhe
 | Severe Loss | `netem loss 10%` on server/worker links | 1,000 completed; duplicate results suppressed |
 | Delayed ACKs | `netem delay 150ms` on server outbound links | 1,000 completed; no infinite result retransmission |
 
-**Metrics.** `total_completion_time` (the runner's `seconds` column), `reassigned_task_count` (`reassigned`), `duplicate_results_dropped` (`duplicates`), and `worker_idle_time_ms` (`idle_ms`). Summed idle values are not comparable to survivor-only averages in the crash run. The delayed-ACK scenario impairs **all** outbound server packets, not just ACKs.
+**Metrics.** `total_completion_time` (the runner's `seconds` column), `reassigned_task_count` (`reassigned`), `duplicate_results_dropped` (`duplicates`), and `worker_idle_time_ms` (`idle_ms`). In `summary.csv`, idle time is the sum of the four worker measurements and is left blank for the crash scenario because the terminated worker does not write a final idle-time record. Figure 4 is calculated separately from worker logs: it shows the median across runs of the average idle time among workers that reported a value, so the crash bar represents the three surviving workers. These are different aggregations and should not be compared as if they were the same metric. The delayed-ACK scenario impairs **all** outbound server packets, not just ACKs.
 
 **Linux impairment commands** (example links; apply to all four matching interfaces):
 
@@ -236,7 +236,7 @@ python3 plot_results.py
 
 The runner generates `results/raw_measurements.csv`, `results/summary.csv`, timestamped `server.log` and `w1.log`–`w4.log` per run, and eight `packets.pcap` captures. The charts are regenerated from the new measurements. The reported measurements are taken from `results/summary.csv`.
 
-**Measured results (runs of 18–19 December 2026):** All 20/20 trials passed (1,000/1,000 tasks each). The following values are from `results/summary.csv`:
+**Final measured results (runs of 18–19 December 2026; values checked against the submitted `results/summary.csv`):** All 20/20 trials passed (1,000/1,000 tasks each). The following values are from `results/summary.csv`:
 
 | Scenario | Completion time (s): min / median / max | Reassigned: min / median / max | Duplicates: min / median / max |
 |---|---|---|---|
@@ -245,7 +245,7 @@ The runner generates `results/raw_measurements.csv`, `results/summary.csv`, time
 | 10% packet loss | 152.04 / 166.12 / 176.87 | 98 / 111 / 116 | 109 / 119 / 139 |
 | Delayed ACK | 46.10 / 47.60 / 49.98 | 0 / 0 / 0 | 0 / 0 / 10 |
 
-Total worker idle time (ms), min / median / max: baseline 58,776.56 / 66,727.19 / 81,655.37; packet loss 580,252.75 / 649,092.71 / 685,021.64; delayed ACK 179,391.59 / 184,420.65 / 193,953.33. Crash idle time is unavailable in the summary because the terminated worker does not write a final idle-time record.
+Total worker idle time (ms), min / median / max: baseline 58,776.56 / 66,727.19 / 81,655.37; packet loss 580,252.75 / 649,092.71 / 685,021.64; delayed ACK 179,391.59 / 184,420.65 / 193,953.33. Crash idle time is unavailable in `summary.csv` because the terminated worker does not write a final idle-time record. Figure 4 instead averages the reporting workers within each run and then takes the median across the five runs; its crash value therefore represents the three surviving workers.
 
 ## 7. Example Use Case Walkthrough
 
