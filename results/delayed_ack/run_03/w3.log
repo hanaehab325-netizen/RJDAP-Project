@@ -1,0 +1,1791 @@
+[2026-12-19 00:14:49.221137] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:49.226487] [Worker 3] SEND WORKER_JOIN task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:49.402222] [Worker 3] RECV datagram bytes=21 src=server
+[2026-12-19 00:14:49.410453] [Worker 3] DECODE TASK_DISPATCH task=3 attempt=1 bytes=21
+[2026-12-19 00:14:49.413713] [Worker 3] Task 3: 3 + 6 = 9
+[2026-12-19 00:14:49.423108] [Worker 3] SEND TASK_RESULT task=3 attempt=1 bytes=19 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:49.602415] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:49.606763] [Worker 3] DECODE ACK_RESULT task=3 attempt=1 bytes=14
+[2026-12-19 00:14:49.611107] [Worker 3] ACK_RESULT task=3
+[2026-12-19 00:14:49.614714] [Worker 3] RECV datagram bytes=22 src=server
+[2026-12-19 00:14:49.618808] [Worker 3] DECODE TASK_DISPATCH task=8 attempt=1 bytes=22
+[2026-12-19 00:14:49.622786] [Worker 3] Task 8: 8 + 16 = 24
+[2026-12-19 00:14:49.624859] [Worker 3] SEND TASK_RESULT task=8 attempt=1 bytes=20 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:49.892811] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:49.898279] [Worker 3] DECODE ACK_RESULT task=8 attempt=1 bytes=14
+[2026-12-19 00:14:49.900141] [Worker 3] ACK_RESULT task=8
+[2026-12-19 00:14:49.901969] [Worker 3] RECV datagram bytes=23 src=server
+[2026-12-19 00:14:49.903526] [Worker 3] DECODE TASK_DISPATCH task=12 attempt=1 bytes=23
+[2026-12-19 00:14:49.905149] [Worker 3] Task 12: 12 + 24 = 36
+[2026-12-19 00:14:49.906824] [Worker 3] SEND TASK_RESULT task=12 attempt=1 bytes=20 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:50.073324] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:50.076083] [Worker 3] DECODE ACK_RESULT task=12 attempt=1 bytes=14
+[2026-12-19 00:14:50.078907] [Worker 3] ACK_RESULT task=12
+[2026-12-19 00:14:50.081358] [Worker 3] RECV datagram bytes=23 src=server
+[2026-12-19 00:14:50.082901] [Worker 3] DECODE TASK_DISPATCH task=16 attempt=1 bytes=23
+[2026-12-19 00:14:50.084094] [Worker 3] Task 16: 16 + 32 = 48
+[2026-12-19 00:14:50.085468] [Worker 3] SEND TASK_RESULT task=16 attempt=1 bytes=20 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:50.243309] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:50.246612] [Worker 3] DECODE ACK_RESULT task=16 attempt=1 bytes=14
+[2026-12-19 00:14:50.251834] [Worker 3] ACK_RESULT task=16
+[2026-12-19 00:14:50.258855] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:50.266304] [Worker 3] RECV datagram bytes=23 src=server
+[2026-12-19 00:14:50.270919] [Worker 3] DECODE TASK_DISPATCH task=20 attempt=1 bytes=23
+[2026-12-19 00:14:50.271760] [Worker 3] Task 20: 20 + 40 = 60
+[2026-12-19 00:14:50.272721] [Worker 3] SEND TASK_RESULT task=20 attempt=1 bytes=20 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:50.432825] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:50.444339] [Worker 3] DECODE ACK_RESULT task=20 attempt=1 bytes=14
+[2026-12-19 00:14:50.453174] [Worker 3] ACK_RESULT task=20
+[2026-12-19 00:14:50.456897] [Worker 3] RECV datagram bytes=23 src=server
+[2026-12-19 00:14:50.458968] [Worker 3] DECODE TASK_DISPATCH task=24 attempt=1 bytes=23
+[2026-12-19 00:14:50.461078] [Worker 3] Task 24: 24 + 48 = 72
+[2026-12-19 00:14:50.462973] [Worker 3] SEND TASK_RESULT task=24 attempt=1 bytes=20 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:50.634031] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:50.636752] [Worker 3] DECODE ACK_RESULT task=24 attempt=1 bytes=14
+[2026-12-19 00:14:50.639009] [Worker 3] ACK_RESULT task=24
+[2026-12-19 00:14:50.641205] [Worker 3] RECV datagram bytes=23 src=server
+[2026-12-19 00:14:50.645114] [Worker 3] DECODE TASK_DISPATCH task=28 attempt=1 bytes=23
+[2026-12-19 00:14:50.649730] [Worker 3] Task 28: 28 + 56 = 84
+[2026-12-19 00:14:50.652160] [Worker 3] SEND TASK_RESULT task=28 attempt=1 bytes=20 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:50.822457] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:50.824945] [Worker 3] DECODE ACK_RESULT task=28 attempt=1 bytes=14
+[2026-12-19 00:14:50.826743] [Worker 3] ACK_RESULT task=28
+[2026-12-19 00:14:50.828751] [Worker 3] RECV datagram bytes=23 src=server
+[2026-12-19 00:14:50.829970] [Worker 3] DECODE TASK_DISPATCH task=32 attempt=1 bytes=23
+[2026-12-19 00:14:50.832033] [Worker 3] Task 32: 32 + 64 = 96
+[2026-12-19 00:14:50.832831] [Worker 3] SEND TASK_RESULT task=32 attempt=1 bytes=20 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:50.994775] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:51.001199] [Worker 3] DECODE ACK_RESULT task=32 attempt=1 bytes=14
+[2026-12-19 00:14:51.004876] [Worker 3] ACK_RESULT task=32
+[2026-12-19 00:14:51.007334] [Worker 3] RECV datagram bytes=23 src=server
+[2026-12-19 00:14:51.009179] [Worker 3] DECODE TASK_DISPATCH task=36 attempt=1 bytes=23
+[2026-12-19 00:14:51.010147] [Worker 3] Task 36: 36 + 72 = 108
+[2026-12-19 00:14:51.012171] [Worker 3] SEND TASK_RESULT task=36 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:51.183506] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:51.194631] [Worker 3] DECODE ACK_RESULT task=36 attempt=1 bytes=14
+[2026-12-19 00:14:51.200309] [Worker 3] ACK_RESULT task=36
+[2026-12-19 00:14:51.204977] [Worker 3] RECV datagram bytes=23 src=server
+[2026-12-19 00:14:51.231027] [Worker 3] DECODE TASK_DISPATCH task=40 attempt=1 bytes=23
+[2026-12-19 00:14:51.235796] [Worker 3] Task 40: 40 + 80 = 120
+[2026-12-19 00:14:51.239503] [Worker 3] SEND TASK_RESULT task=40 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:51.407844] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:51.434425] [Worker 3] DECODE ACK_RESULT task=40 attempt=1 bytes=14
+[2026-12-19 00:14:51.450315] [Worker 3] ACK_RESULT task=40
+[2026-12-19 00:14:51.454981] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:51.460466] [Worker 3] RECV datagram bytes=23 src=server
+[2026-12-19 00:14:51.480446] [Worker 3] DECODE TASK_DISPATCH task=44 attempt=1 bytes=23
+[2026-12-19 00:14:51.486930] [Worker 3] Task 44: 44 + 88 = 132
+[2026-12-19 00:14:51.488845] [Worker 3] SEND TASK_RESULT task=44 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:51.749473] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:51.765955] [Worker 3] DECODE ACK_RESULT task=44 attempt=1 bytes=14
+[2026-12-19 00:14:51.768844] [Worker 3] ACK_RESULT task=44
+[2026-12-19 00:14:51.771586] [Worker 3] RECV datagram bytes=23 src=server
+[2026-12-19 00:14:51.772635] [Worker 3] DECODE TASK_DISPATCH task=49 attempt=1 bytes=23
+[2026-12-19 00:14:51.774940] [Worker 3] Task 49: 49 + 98 = 147
+[2026-12-19 00:14:51.777069] [Worker 3] SEND TASK_RESULT task=49 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:51.938788] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:51.940651] [Worker 3] DECODE ACK_RESULT task=49 attempt=1 bytes=14
+[2026-12-19 00:14:51.942266] [Worker 3] ACK_RESULT task=49
+[2026-12-19 00:14:51.946557] [Worker 3] RECV datagram bytes=24 src=server
+[2026-12-19 00:14:51.950237] [Worker 3] DECODE TASK_DISPATCH task=53 attempt=1 bytes=24
+[2026-12-19 00:14:51.955730] [Worker 3] Task 53: 53 + 106 = 159
+[2026-12-19 00:14:51.965637] [Worker 3] SEND TASK_RESULT task=53 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:52.144153] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:52.144897] [Worker 3] DECODE ACK_RESULT task=53 attempt=1 bytes=14
+[2026-12-19 00:14:52.145573] [Worker 3] ACK_RESULT task=53
+[2026-12-19 00:14:52.149624] [Worker 3] RECV datagram bytes=24 src=server
+[2026-12-19 00:14:52.152657] [Worker 3] DECODE TASK_DISPATCH task=57 attempt=1 bytes=24
+[2026-12-19 00:14:52.153566] [Worker 3] Task 57: 57 + 114 = 171
+[2026-12-19 00:14:52.155520] [Worker 3] SEND TASK_RESULT task=57 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:52.310187] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:52.311475] [Worker 3] DECODE ACK_RESULT task=57 attempt=1 bytes=14
+[2026-12-19 00:14:52.312267] [Worker 3] ACK_RESULT task=57
+[2026-12-19 00:14:52.313205] [Worker 3] RECV datagram bytes=24 src=server
+[2026-12-19 00:14:52.314458] [Worker 3] DECODE TASK_DISPATCH task=61 attempt=1 bytes=24
+[2026-12-19 00:14:52.315132] [Worker 3] Task 61: 61 + 122 = 183
+[2026-12-19 00:14:52.316018] [Worker 3] SEND TASK_RESULT task=61 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:52.473305] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:52.474277] [Worker 3] DECODE ACK_RESULT task=61 attempt=1 bytes=14
+[2026-12-19 00:14:52.475273] [Worker 3] ACK_RESULT task=61
+[2026-12-19 00:14:52.476324] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:52.477815] [Worker 3] RECV datagram bytes=24 src=server
+[2026-12-19 00:14:52.486868] [Worker 3] DECODE TASK_DISPATCH task=65 attempt=1 bytes=24
+[2026-12-19 00:14:52.489959] [Worker 3] Task 65: 65 + 130 = 195
+[2026-12-19 00:14:52.491354] [Worker 3] SEND TASK_RESULT task=65 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:52.647876] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:52.653189] [Worker 3] DECODE ACK_RESULT task=65 attempt=1 bytes=14
+[2026-12-19 00:14:52.656099] [Worker 3] ACK_RESULT task=65
+[2026-12-19 00:14:52.660057] [Worker 3] RECV datagram bytes=24 src=server
+[2026-12-19 00:14:52.662386] [Worker 3] DECODE TASK_DISPATCH task=69 attempt=1 bytes=24
+[2026-12-19 00:14:52.664049] [Worker 3] Task 69: 69 + 138 = 207
+[2026-12-19 00:14:52.670306] [Worker 3] SEND TASK_RESULT task=69 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:52.828130] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:52.829087] [Worker 3] DECODE ACK_RESULT task=69 attempt=1 bytes=14
+[2026-12-19 00:14:52.829786] [Worker 3] ACK_RESULT task=69
+[2026-12-19 00:14:52.830454] [Worker 3] RECV datagram bytes=24 src=server
+[2026-12-19 00:14:52.831004] [Worker 3] DECODE TASK_DISPATCH task=73 attempt=1 bytes=24
+[2026-12-19 00:14:52.831631] [Worker 3] Task 73: 73 + 146 = 219
+[2026-12-19 00:14:52.832409] [Worker 3] SEND TASK_RESULT task=73 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:52.986583] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:52.991966] [Worker 3] DECODE ACK_RESULT task=73 attempt=1 bytes=14
+[2026-12-19 00:14:52.995174] [Worker 3] ACK_RESULT task=73
+[2026-12-19 00:14:52.996952] [Worker 3] RECV datagram bytes=24 src=server
+[2026-12-19 00:14:52.998728] [Worker 3] DECODE TASK_DISPATCH task=77 attempt=1 bytes=24
+[2026-12-19 00:14:53.002409] [Worker 3] Task 77: 77 + 154 = 231
+[2026-12-19 00:14:53.004148] [Worker 3] SEND TASK_RESULT task=77 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:53.177690] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:53.186117] [Worker 3] DECODE ACK_RESULT task=77 attempt=1 bytes=14
+[2026-12-19 00:14:53.188366] [Worker 3] ACK_RESULT task=77
+[2026-12-19 00:14:53.194061] [Worker 3] RECV datagram bytes=24 src=server
+[2026-12-19 00:14:53.197002] [Worker 3] DECODE TASK_DISPATCH task=81 attempt=1 bytes=24
+[2026-12-19 00:14:53.198971] [Worker 3] Task 81: 81 + 162 = 243
+[2026-12-19 00:14:53.200264] [Worker 3] SEND TASK_RESULT task=81 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:53.407877] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:53.410510] [Worker 3] DECODE ACK_RESULT task=81 attempt=1 bytes=14
+[2026-12-19 00:14:53.414969] [Worker 3] ACK_RESULT task=81
+[2026-12-19 00:14:53.417509] [Worker 3] RECV datagram bytes=24 src=server
+[2026-12-19 00:14:53.419986] [Worker 3] DECODE TASK_DISPATCH task=85 attempt=1 bytes=24
+[2026-12-19 00:14:53.427704] [Worker 3] Task 85: 85 + 170 = 255
+[2026-12-19 00:14:53.434494] [Worker 3] SEND TASK_RESULT task=85 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:53.623044] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:53.633772] [Worker 3] DECODE ACK_RESULT task=85 attempt=1 bytes=14
+[2026-12-19 00:14:53.636617] [Worker 3] ACK_RESULT task=85
+[2026-12-19 00:14:53.638904] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:53.642137] [Worker 3] RECV datagram bytes=24 src=server
+[2026-12-19 00:14:53.643350] [Worker 3] DECODE TASK_DISPATCH task=89 attempt=1 bytes=24
+[2026-12-19 00:14:53.649088] [Worker 3] Task 89: 89 + 178 = 267
+[2026-12-19 00:14:53.654182] [Worker 3] SEND TASK_RESULT task=89 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:53.846552] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:53.849986] [Worker 3] DECODE ACK_RESULT task=89 attempt=1 bytes=14
+[2026-12-19 00:14:53.852001] [Worker 3] ACK_RESULT task=89
+[2026-12-19 00:14:53.854936] [Worker 3] RECV datagram bytes=24 src=server
+[2026-12-19 00:14:53.861742] [Worker 3] DECODE TASK_DISPATCH task=93 attempt=1 bytes=24
+[2026-12-19 00:14:53.867622] [Worker 3] Task 93: 93 + 186 = 279
+[2026-12-19 00:14:53.877649] [Worker 3] SEND TASK_RESULT task=93 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:54.052647] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:54.064200] [Worker 3] DECODE ACK_RESULT task=93 attempt=1 bytes=14
+[2026-12-19 00:14:54.066689] [Worker 3] ACK_RESULT task=93
+[2026-12-19 00:14:54.068868] [Worker 3] RECV datagram bytes=24 src=server
+[2026-12-19 00:14:54.071568] [Worker 3] DECODE TASK_DISPATCH task=97 attempt=1 bytes=24
+[2026-12-19 00:14:54.075353] [Worker 3] Task 97: 97 + 194 = 291
+[2026-12-19 00:14:54.079824] [Worker 3] SEND TASK_RESULT task=97 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:54.259852] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:54.272525] [Worker 3] DECODE ACK_RESULT task=97 attempt=1 bytes=14
+[2026-12-19 00:14:54.276382] [Worker 3] ACK_RESULT task=97
+[2026-12-19 00:14:54.278350] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:54.282383] [Worker 3] DECODE TASK_DISPATCH task=101 attempt=1 bytes=25
+[2026-12-19 00:14:54.285140] [Worker 3] Task 101: 101 + 202 = 303
+[2026-12-19 00:14:54.288270] [Worker 3] SEND TASK_RESULT task=101 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:54.451295] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:54.454829] [Worker 3] DECODE ACK_RESULT task=101 attempt=1 bytes=14
+[2026-12-19 00:14:54.457838] [Worker 3] ACK_RESULT task=101
+[2026-12-19 00:14:54.460085] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:54.461879] [Worker 3] DECODE TASK_DISPATCH task=105 attempt=1 bytes=25
+[2026-12-19 00:14:54.463542] [Worker 3] Task 105: 105 + 210 = 315
+[2026-12-19 00:14:54.465044] [Worker 3] SEND TASK_RESULT task=105 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:54.621173] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:54.622530] [Worker 3] DECODE ACK_RESULT task=105 attempt=1 bytes=14
+[2026-12-19 00:14:54.623856] [Worker 3] ACK_RESULT task=105
+[2026-12-19 00:14:54.625605] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:54.632546] [Worker 3] DECODE TASK_DISPATCH task=109 attempt=1 bytes=25
+[2026-12-19 00:14:54.636303] [Worker 3] Task 109: 109 + 218 = 327
+[2026-12-19 00:14:54.637642] [Worker 3] SEND TASK_RESULT task=109 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:54.792879] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:54.793968] [Worker 3] DECODE ACK_RESULT task=109 attempt=1 bytes=14
+[2026-12-19 00:14:54.794633] [Worker 3] ACK_RESULT task=109
+[2026-12-19 00:14:54.795245] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:54.796121] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:54.797074] [Worker 3] DECODE TASK_DISPATCH task=113 attempt=1 bytes=25
+[2026-12-19 00:14:54.798655] [Worker 3] Task 113: 113 + 226 = 339
+[2026-12-19 00:14:54.802408] [Worker 3] SEND TASK_RESULT task=113 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:54.964070] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:54.965043] [Worker 3] DECODE ACK_RESULT task=113 attempt=1 bytes=14
+[2026-12-19 00:14:54.965813] [Worker 3] ACK_RESULT task=113
+[2026-12-19 00:14:54.966503] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:54.967041] [Worker 3] DECODE TASK_DISPATCH task=117 attempt=1 bytes=25
+[2026-12-19 00:14:54.967640] [Worker 3] Task 117: 117 + 234 = 351
+[2026-12-19 00:14:54.968243] [Worker 3] SEND TASK_RESULT task=117 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:55.125180] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:55.126986] [Worker 3] DECODE ACK_RESULT task=117 attempt=1 bytes=14
+[2026-12-19 00:14:55.129051] [Worker 3] ACK_RESULT task=117
+[2026-12-19 00:14:55.135032] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:55.144908] [Worker 3] DECODE TASK_DISPATCH task=121 attempt=1 bytes=25
+[2026-12-19 00:14:55.150468] [Worker 3] Task 121: 121 + 242 = 363
+[2026-12-19 00:14:55.154923] [Worker 3] SEND TASK_RESULT task=121 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:55.337565] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:55.353635] [Worker 3] DECODE ACK_RESULT task=121 attempt=1 bytes=14
+[2026-12-19 00:14:55.355509] [Worker 3] ACK_RESULT task=121
+[2026-12-19 00:14:55.360472] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:55.365344] [Worker 3] DECODE TASK_DISPATCH task=125 attempt=1 bytes=25
+[2026-12-19 00:14:55.373866] [Worker 3] Task 125: 125 + 250 = 375
+[2026-12-19 00:14:55.379835] [Worker 3] SEND TASK_RESULT task=125 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:55.558239] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:55.562672] [Worker 3] DECODE ACK_RESULT task=125 attempt=1 bytes=14
+[2026-12-19 00:14:55.567856] [Worker 3] ACK_RESULT task=125
+[2026-12-19 00:14:55.571039] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:55.574857] [Worker 3] DECODE TASK_DISPATCH task=129 attempt=1 bytes=25
+[2026-12-19 00:14:55.579034] [Worker 3] Task 129: 129 + 258 = 387
+[2026-12-19 00:14:55.583707] [Worker 3] SEND TASK_RESULT task=129 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:55.749526] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:55.764729] [Worker 3] DECODE ACK_RESULT task=129 attempt=1 bytes=14
+[2026-12-19 00:14:55.770004] [Worker 3] ACK_RESULT task=129
+[2026-12-19 00:14:55.784039] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:55.790237] [Worker 3] DECODE TASK_DISPATCH task=133 attempt=1 bytes=25
+[2026-12-19 00:14:55.792640] [Worker 3] Task 133: 133 + 266 = 399
+[2026-12-19 00:14:55.800544] [Worker 3] SEND TASK_RESULT task=133 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:55.804883] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:55.985955] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:55.991677] [Worker 3] DECODE ACK_RESULT task=133 attempt=1 bytes=14
+[2026-12-19 00:14:55.993028] [Worker 3] ACK_RESULT task=133
+[2026-12-19 00:14:55.996193] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:56.001598] [Worker 3] DECODE TASK_DISPATCH task=137 attempt=1 bytes=25
+[2026-12-19 00:14:56.010578] [Worker 3] Task 137: 137 + 274 = 411
+[2026-12-19 00:14:56.011916] [Worker 3] SEND TASK_RESULT task=137 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:56.166032] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:56.168378] [Worker 3] DECODE ACK_RESULT task=137 attempt=1 bytes=14
+[2026-12-19 00:14:56.169747] [Worker 3] ACK_RESULT task=137
+[2026-12-19 00:14:56.173896] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:56.176392] [Worker 3] DECODE TASK_DISPATCH task=141 attempt=1 bytes=25
+[2026-12-19 00:14:56.180708] [Worker 3] Task 141: 141 + 282 = 423
+[2026-12-19 00:14:56.187003] [Worker 3] SEND TASK_RESULT task=141 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:56.370221] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:56.372685] [Worker 3] DECODE ACK_RESULT task=141 attempt=1 bytes=14
+[2026-12-19 00:14:56.374838] [Worker 3] ACK_RESULT task=141
+[2026-12-19 00:14:56.378479] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:56.380392] [Worker 3] DECODE TASK_DISPATCH task=145 attempt=1 bytes=25
+[2026-12-19 00:14:56.382547] [Worker 3] Task 145: 145 + 290 = 435
+[2026-12-19 00:14:56.384793] [Worker 3] SEND TASK_RESULT task=145 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:56.544690] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:56.551787] [Worker 3] DECODE ACK_RESULT task=145 attempt=1 bytes=14
+[2026-12-19 00:14:56.556485] [Worker 3] ACK_RESULT task=145
+[2026-12-19 00:14:56.561019] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:56.576431] [Worker 3] DECODE TASK_DISPATCH task=149 attempt=1 bytes=25
+[2026-12-19 00:14:56.592273] [Worker 3] Task 149: 149 + 298 = 447
+[2026-12-19 00:14:56.596624] [Worker 3] SEND TASK_RESULT task=149 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:56.776691] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:56.779425] [Worker 3] DECODE ACK_RESULT task=149 attempt=1 bytes=14
+[2026-12-19 00:14:56.787347] [Worker 3] ACK_RESULT task=149
+[2026-12-19 00:14:56.790004] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:56.794906] [Worker 3] DECODE TASK_DISPATCH task=153 attempt=1 bytes=25
+[2026-12-19 00:14:56.798095] [Worker 3] Task 153: 153 + 306 = 459
+[2026-12-19 00:14:56.802399] [Worker 3] SEND TASK_RESULT task=153 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:56.986646] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:56.989152] [Worker 3] DECODE ACK_RESULT task=153 attempt=1 bytes=14
+[2026-12-19 00:14:56.994356] [Worker 3] ACK_RESULT task=153
+[2026-12-19 00:14:56.998964] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:57.006561] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:57.012272] [Worker 3] DECODE TASK_DISPATCH task=157 attempt=1 bytes=25
+[2026-12-19 00:14:57.016543] [Worker 3] Task 157: 157 + 314 = 471
+[2026-12-19 00:14:57.024606] [Worker 3] SEND TASK_RESULT task=157 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:57.190435] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:57.193997] [Worker 3] DECODE ACK_RESULT task=157 attempt=1 bytes=14
+[2026-12-19 00:14:57.196519] [Worker 3] ACK_RESULT task=157
+[2026-12-19 00:14:57.198716] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:57.200703] [Worker 3] DECODE TASK_DISPATCH task=161 attempt=1 bytes=25
+[2026-12-19 00:14:57.202657] [Worker 3] Task 161: 161 + 322 = 483
+[2026-12-19 00:14:57.204253] [Worker 3] SEND TASK_RESULT task=161 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:57.378677] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:57.379994] [Worker 3] DECODE ACK_RESULT task=161 attempt=1 bytes=14
+[2026-12-19 00:14:57.380563] [Worker 3] ACK_RESULT task=161
+[2026-12-19 00:14:57.385432] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:57.386245] [Worker 3] DECODE TASK_DISPATCH task=165 attempt=1 bytes=25
+[2026-12-19 00:14:57.386803] [Worker 3] Task 165: 165 + 330 = 495
+[2026-12-19 00:14:57.387372] [Worker 3] SEND TASK_RESULT task=165 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:57.548760] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:57.550278] [Worker 3] DECODE ACK_RESULT task=165 attempt=1 bytes=14
+[2026-12-19 00:14:57.551230] [Worker 3] ACK_RESULT task=165
+[2026-12-19 00:14:57.552198] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:57.552770] [Worker 3] DECODE TASK_DISPATCH task=169 attempt=1 bytes=25
+[2026-12-19 00:14:57.553520] [Worker 3] Task 169: 169 + 338 = 507
+[2026-12-19 00:14:57.554324] [Worker 3] SEND TASK_RESULT task=169 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:57.708662] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:57.711815] [Worker 3] DECODE ACK_RESULT task=169 attempt=1 bytes=14
+[2026-12-19 00:14:57.714210] [Worker 3] ACK_RESULT task=169
+[2026-12-19 00:14:57.716480] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:57.718614] [Worker 3] DECODE TASK_DISPATCH task=173 attempt=1 bytes=25
+[2026-12-19 00:14:57.720278] [Worker 3] Task 173: 173 + 346 = 519
+[2026-12-19 00:14:57.722058] [Worker 3] SEND TASK_RESULT task=173 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:57.879113] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:57.886420] [Worker 3] DECODE ACK_RESULT task=173 attempt=1 bytes=14
+[2026-12-19 00:14:57.888006] [Worker 3] ACK_RESULT task=173
+[2026-12-19 00:14:57.889320] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:57.890808] [Worker 3] DECODE TASK_DISPATCH task=177 attempt=1 bytes=25
+[2026-12-19 00:14:57.892317] [Worker 3] Task 177: 177 + 354 = 531
+[2026-12-19 00:14:57.894513] [Worker 3] SEND TASK_RESULT task=177 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:58.052154] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:58.056090] [Worker 3] DECODE ACK_RESULT task=177 attempt=1 bytes=14
+[2026-12-19 00:14:58.058643] [Worker 3] ACK_RESULT task=177
+[2026-12-19 00:14:58.061068] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:58.063291] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:58.064919] [Worker 3] DECODE TASK_DISPATCH task=181 attempt=1 bytes=25
+[2026-12-19 00:14:58.066816] [Worker 3] Task 181: 181 + 362 = 543
+[2026-12-19 00:14:58.068546] [Worker 3] SEND TASK_RESULT task=181 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:58.222893] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:58.225379] [Worker 3] DECODE ACK_RESULT task=181 attempt=1 bytes=14
+[2026-12-19 00:14:58.227687] [Worker 3] ACK_RESULT task=181
+[2026-12-19 00:14:58.230370] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:58.231263] [Worker 3] DECODE TASK_DISPATCH task=185 attempt=1 bytes=25
+[2026-12-19 00:14:58.232200] [Worker 3] Task 185: 185 + 370 = 555
+[2026-12-19 00:14:58.233085] [Worker 3] SEND TASK_RESULT task=185 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:58.395575] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:58.408525] [Worker 3] DECODE ACK_RESULT task=185 attempt=1 bytes=14
+[2026-12-19 00:14:58.413491] [Worker 3] ACK_RESULT task=185
+[2026-12-19 00:14:58.414568] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:58.416106] [Worker 3] DECODE TASK_DISPATCH task=189 attempt=1 bytes=25
+[2026-12-19 00:14:58.418052] [Worker 3] Task 189: 189 + 378 = 567
+[2026-12-19 00:14:58.421837] [Worker 3] SEND TASK_RESULT task=189 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:58.603363] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:58.608746] [Worker 3] DECODE ACK_RESULT task=189 attempt=1 bytes=14
+[2026-12-19 00:14:58.613596] [Worker 3] ACK_RESULT task=189
+[2026-12-19 00:14:58.615720] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:58.617927] [Worker 3] DECODE TASK_DISPATCH task=193 attempt=1 bytes=25
+[2026-12-19 00:14:58.619497] [Worker 3] Task 193: 193 + 386 = 579
+[2026-12-19 00:14:58.620973] [Worker 3] SEND TASK_RESULT task=193 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:58.789894] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:58.794994] [Worker 3] DECODE ACK_RESULT task=193 attempt=1 bytes=14
+[2026-12-19 00:14:58.797709] [Worker 3] ACK_RESULT task=193
+[2026-12-19 00:14:58.805363] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:58.808268] [Worker 3] DECODE TASK_DISPATCH task=197 attempt=1 bytes=25
+[2026-12-19 00:14:58.811409] [Worker 3] Task 197: 197 + 394 = 591
+[2026-12-19 00:14:58.813681] [Worker 3] SEND TASK_RESULT task=197 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:58.990248] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:58.997884] [Worker 3] DECODE ACK_RESULT task=197 attempt=1 bytes=14
+[2026-12-19 00:14:58.999058] [Worker 3] ACK_RESULT task=197
+[2026-12-19 00:14:59.000244] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:59.002491] [Worker 3] DECODE TASK_DISPATCH task=201 attempt=1 bytes=25
+[2026-12-19 00:14:59.003657] [Worker 3] Task 201: 201 + 402 = 603
+[2026-12-19 00:14:59.004589] [Worker 3] SEND TASK_RESULT task=201 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:59.162485] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:59.166923] [Worker 3] DECODE ACK_RESULT task=201 attempt=1 bytes=14
+[2026-12-19 00:14:59.169420] [Worker 3] ACK_RESULT task=201
+[2026-12-19 00:14:59.171783] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:59.173993] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:59.176488] [Worker 3] DECODE TASK_DISPATCH task=205 attempt=1 bytes=25
+[2026-12-19 00:14:59.179045] [Worker 3] Task 205: 205 + 410 = 615
+[2026-12-19 00:14:59.180290] [Worker 3] SEND TASK_RESULT task=205 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:59.334774] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:59.339300] [Worker 3] DECODE ACK_RESULT task=205 attempt=1 bytes=14
+[2026-12-19 00:14:59.342074] [Worker 3] ACK_RESULT task=205
+[2026-12-19 00:14:59.344458] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:59.347572] [Worker 3] DECODE TASK_DISPATCH task=209 attempt=1 bytes=25
+[2026-12-19 00:14:59.353437] [Worker 3] Task 209: 209 + 418 = 627
+[2026-12-19 00:14:59.355973] [Worker 3] SEND TASK_RESULT task=209 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:59.521072] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:59.529051] [Worker 3] DECODE ACK_RESULT task=209 attempt=1 bytes=14
+[2026-12-19 00:14:59.534046] [Worker 3] ACK_RESULT task=209
+[2026-12-19 00:14:59.538233] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:59.540085] [Worker 3] DECODE TASK_DISPATCH task=213 attempt=1 bytes=25
+[2026-12-19 00:14:59.541639] [Worker 3] Task 213: 213 + 426 = 639
+[2026-12-19 00:14:59.542996] [Worker 3] SEND TASK_RESULT task=213 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:59.701949] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:59.706218] [Worker 3] DECODE ACK_RESULT task=213 attempt=1 bytes=14
+[2026-12-19 00:14:59.709623] [Worker 3] ACK_RESULT task=213
+[2026-12-19 00:14:59.712677] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:59.714924] [Worker 3] DECODE TASK_DISPATCH task=217 attempt=1 bytes=25
+[2026-12-19 00:14:59.717188] [Worker 3] Task 217: 217 + 434 = 651
+[2026-12-19 00:14:59.719192] [Worker 3] SEND TASK_RESULT task=217 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:14:59.876649] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:14:59.881009] [Worker 3] DECODE ACK_RESULT task=217 attempt=1 bytes=14
+[2026-12-19 00:14:59.886104] [Worker 3] ACK_RESULT task=217
+[2026-12-19 00:14:59.888697] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:14:59.890505] [Worker 3] DECODE TASK_DISPATCH task=221 attempt=1 bytes=25
+[2026-12-19 00:14:59.892279] [Worker 3] Task 221: 221 + 442 = 663
+[2026-12-19 00:14:59.893785] [Worker 3] SEND TASK_RESULT task=221 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:00.049781] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:00.057471] [Worker 3] DECODE ACK_RESULT task=221 attempt=1 bytes=14
+[2026-12-19 00:15:00.062184] [Worker 3] ACK_RESULT task=221
+[2026-12-19 00:15:00.065905] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:00.069986] [Worker 3] DECODE TASK_DISPATCH task=225 attempt=1 bytes=25
+[2026-12-19 00:15:00.073980] [Worker 3] Task 225: 225 + 450 = 675
+[2026-12-19 00:15:00.078752] [Worker 3] SEND TASK_RESULT task=225 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:00.263808] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:00.266439] [Worker 3] DECODE ACK_RESULT task=225 attempt=1 bytes=14
+[2026-12-19 00:15:00.268620] [Worker 3] ACK_RESULT task=225
+[2026-12-19 00:15:00.270924] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:00.276774] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:00.283778] [Worker 3] DECODE TASK_DISPATCH task=229 attempt=1 bytes=25
+[2026-12-19 00:15:00.285715] [Worker 3] Task 229: 229 + 458 = 687
+[2026-12-19 00:15:00.290349] [Worker 3] SEND TASK_RESULT task=229 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:00.446690] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:00.449483] [Worker 3] DECODE ACK_RESULT task=229 attempt=1 bytes=14
+[2026-12-19 00:15:00.452144] [Worker 3] ACK_RESULT task=229
+[2026-12-19 00:15:00.454126] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:00.455711] [Worker 3] DECODE TASK_DISPATCH task=233 attempt=1 bytes=25
+[2026-12-19 00:15:00.457514] [Worker 3] Task 233: 233 + 466 = 699
+[2026-12-19 00:15:00.458754] [Worker 3] SEND TASK_RESULT task=233 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:00.614311] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:00.617562] [Worker 3] DECODE ACK_RESULT task=233 attempt=1 bytes=14
+[2026-12-19 00:15:00.620196] [Worker 3] ACK_RESULT task=233
+[2026-12-19 00:15:00.623245] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:00.625377] [Worker 3] DECODE TASK_DISPATCH task=237 attempt=1 bytes=25
+[2026-12-19 00:15:00.627849] [Worker 3] Task 237: 237 + 474 = 711
+[2026-12-19 00:15:00.630462] [Worker 3] SEND TASK_RESULT task=237 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:00.792028] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:00.793855] [Worker 3] DECODE ACK_RESULT task=237 attempt=1 bytes=14
+[2026-12-19 00:15:00.807884] [Worker 3] ACK_RESULT task=237
+[2026-12-19 00:15:00.809778] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:00.816939] [Worker 3] DECODE TASK_DISPATCH task=241 attempt=1 bytes=25
+[2026-12-19 00:15:00.820133] [Worker 3] Task 241: 241 + 482 = 723
+[2026-12-19 00:15:00.821709] [Worker 3] SEND TASK_RESULT task=241 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:00.997848] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:00.999349] [Worker 3] DECODE ACK_RESULT task=241 attempt=1 bytes=14
+[2026-12-19 00:15:01.000473] [Worker 3] ACK_RESULT task=241
+[2026-12-19 00:15:01.001782] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:01.003691] [Worker 3] DECODE TASK_DISPATCH task=245 attempt=1 bytes=25
+[2026-12-19 00:15:01.004958] [Worker 3] Task 245: 245 + 490 = 735
+[2026-12-19 00:15:01.006226] [Worker 3] SEND TASK_RESULT task=245 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:01.170913] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:01.173212] [Worker 3] DECODE ACK_RESULT task=245 attempt=1 bytes=14
+[2026-12-19 00:15:01.176325] [Worker 3] ACK_RESULT task=245
+[2026-12-19 00:15:01.179680] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:01.180745] [Worker 3] DECODE TASK_DISPATCH task=249 attempt=1 bytes=25
+[2026-12-19 00:15:01.182003] [Worker 3] Task 249: 249 + 498 = 747
+[2026-12-19 00:15:01.183138] [Worker 3] SEND TASK_RESULT task=249 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:01.340738] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:01.356979] [Worker 3] DECODE ACK_RESULT task=249 attempt=1 bytes=14
+[2026-12-19 00:15:01.362164] [Worker 3] ACK_RESULT task=249
+[2026-12-19 00:15:01.369370] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:01.392223] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:01.401487] [Worker 3] DECODE TASK_DISPATCH task=253 attempt=1 bytes=25
+[2026-12-19 00:15:01.405364] [Worker 3] Task 253: 253 + 506 = 759
+[2026-12-19 00:15:01.407184] [Worker 3] SEND TASK_RESULT task=253 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:01.643400] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:01.650962] [Worker 3] DECODE ACK_RESULT task=253 attempt=1 bytes=14
+[2026-12-19 00:15:01.658865] [Worker 3] ACK_RESULT task=253
+[2026-12-19 00:15:01.667421] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:01.669655] [Worker 3] DECODE TASK_DISPATCH task=258 attempt=1 bytes=25
+[2026-12-19 00:15:01.675495] [Worker 3] Task 258: 258 + 516 = 774
+[2026-12-19 00:15:01.678773] [Worker 3] SEND TASK_RESULT task=258 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:01.901321] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:01.916051] [Worker 3] DECODE ACK_RESULT task=258 attempt=1 bytes=14
+[2026-12-19 00:15:01.925844] [Worker 3] ACK_RESULT task=258
+[2026-12-19 00:15:01.930920] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:01.936846] [Worker 3] DECODE TASK_DISPATCH task=262 attempt=1 bytes=25
+[2026-12-19 00:15:01.940488] [Worker 3] Task 262: 262 + 524 = 786
+[2026-12-19 00:15:01.943528] [Worker 3] SEND TASK_RESULT task=262 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:02.169809] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:02.171142] [Worker 3] DECODE ACK_RESULT task=262 attempt=1 bytes=14
+[2026-12-19 00:15:02.172293] [Worker 3] ACK_RESULT task=262
+[2026-12-19 00:15:02.178697] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:02.181734] [Worker 3] DECODE TASK_DISPATCH task=265 attempt=1 bytes=25
+[2026-12-19 00:15:02.183253] [Worker 3] Task 265: 265 + 530 = 795
+[2026-12-19 00:15:02.184561] [Worker 3] SEND TASK_RESULT task=265 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:02.341378] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:02.344601] [Worker 3] DECODE ACK_RESULT task=265 attempt=1 bytes=14
+[2026-12-19 00:15:02.347196] [Worker 3] ACK_RESULT task=265
+[2026-12-19 00:15:02.350779] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:02.353948] [Worker 3] DECODE TASK_DISPATCH task=269 attempt=1 bytes=25
+[2026-12-19 00:15:02.357068] [Worker 3] Task 269: 269 + 538 = 807
+[2026-12-19 00:15:02.363549] [Worker 3] SEND TASK_RESULT task=269 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:02.526584] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:02.527863] [Worker 3] DECODE ACK_RESULT task=269 attempt=1 bytes=14
+[2026-12-19 00:15:02.528567] [Worker 3] ACK_RESULT task=269
+[2026-12-19 00:15:02.529213] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:02.529967] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:02.530616] [Worker 3] DECODE TASK_DISPATCH task=273 attempt=1 bytes=25
+[2026-12-19 00:15:02.537640] [Worker 3] Task 273: 273 + 546 = 819
+[2026-12-19 00:15:02.540003] [Worker 3] SEND TASK_RESULT task=273 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:02.693642] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:02.700072] [Worker 3] DECODE ACK_RESULT task=273 attempt=1 bytes=14
+[2026-12-19 00:15:02.702929] [Worker 3] ACK_RESULT task=273
+[2026-12-19 00:15:02.707717] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:02.710356] [Worker 3] DECODE TASK_DISPATCH task=277 attempt=1 bytes=25
+[2026-12-19 00:15:02.715047] [Worker 3] Task 277: 277 + 554 = 831
+[2026-12-19 00:15:02.718964] [Worker 3] SEND TASK_RESULT task=277 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:02.896976] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:02.898369] [Worker 3] DECODE ACK_RESULT task=277 attempt=1 bytes=14
+[2026-12-19 00:15:02.899620] [Worker 3] ACK_RESULT task=277
+[2026-12-19 00:15:02.902917] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:02.904040] [Worker 3] DECODE TASK_DISPATCH task=281 attempt=1 bytes=25
+[2026-12-19 00:15:02.904956] [Worker 3] Task 281: 281 + 562 = 843
+[2026-12-19 00:15:02.905672] [Worker 3] SEND TASK_RESULT task=281 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:03.060558] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:03.062903] [Worker 3] DECODE ACK_RESULT task=281 attempt=1 bytes=14
+[2026-12-19 00:15:03.064642] [Worker 3] ACK_RESULT task=281
+[2026-12-19 00:15:03.066091] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:03.067083] [Worker 3] DECODE TASK_DISPATCH task=285 attempt=1 bytes=25
+[2026-12-19 00:15:03.067942] [Worker 3] Task 285: 285 + 570 = 855
+[2026-12-19 00:15:03.068753] [Worker 3] SEND TASK_RESULT task=285 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:03.223283] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:03.224518] [Worker 3] DECODE ACK_RESULT task=285 attempt=1 bytes=14
+[2026-12-19 00:15:03.226076] [Worker 3] ACK_RESULT task=285
+[2026-12-19 00:15:03.227130] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:03.228112] [Worker 3] DECODE TASK_DISPATCH task=289 attempt=1 bytes=25
+[2026-12-19 00:15:03.229133] [Worker 3] Task 289: 289 + 578 = 867
+[2026-12-19 00:15:03.229881] [Worker 3] SEND TASK_RESULT task=289 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:03.384110] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:03.384923] [Worker 3] DECODE ACK_RESULT task=289 attempt=1 bytes=14
+[2026-12-19 00:15:03.385649] [Worker 3] ACK_RESULT task=289
+[2026-12-19 00:15:03.386406] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:03.387194] [Worker 3] DECODE TASK_DISPATCH task=293 attempt=1 bytes=25
+[2026-12-19 00:15:03.387765] [Worker 3] Task 293: 293 + 586 = 879
+[2026-12-19 00:15:03.388629] [Worker 3] SEND TASK_RESULT task=293 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:03.545483] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:03.546509] [Worker 3] DECODE ACK_RESULT task=293 attempt=1 bytes=14
+[2026-12-19 00:15:03.547303] [Worker 3] ACK_RESULT task=293
+[2026-12-19 00:15:03.548471] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:03.549220] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:03.550382] [Worker 3] DECODE TASK_DISPATCH task=297 attempt=1 bytes=25
+[2026-12-19 00:15:03.551091] [Worker 3] Task 297: 297 + 594 = 891
+[2026-12-19 00:15:03.551857] [Worker 3] SEND TASK_RESULT task=297 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:03.705717] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:03.714404] [Worker 3] DECODE ACK_RESULT task=297 attempt=1 bytes=14
+[2026-12-19 00:15:03.722074] [Worker 3] ACK_RESULT task=297
+[2026-12-19 00:15:03.729392] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:03.733137] [Worker 3] DECODE TASK_DISPATCH task=301 attempt=1 bytes=25
+[2026-12-19 00:15:03.741178] [Worker 3] Task 301: 301 + 602 = 903
+[2026-12-19 00:15:03.746707] [Worker 3] SEND TASK_RESULT task=301 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:03.937152] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:03.938049] [Worker 3] DECODE ACK_RESULT task=301 attempt=1 bytes=14
+[2026-12-19 00:15:03.938807] [Worker 3] ACK_RESULT task=301
+[2026-12-19 00:15:03.939379] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:03.940020] [Worker 3] DECODE TASK_DISPATCH task=305 attempt=1 bytes=25
+[2026-12-19 00:15:03.940790] [Worker 3] Task 305: 305 + 610 = 915
+[2026-12-19 00:15:03.941485] [Worker 3] SEND TASK_RESULT task=305 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:04.094693] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:04.098046] [Worker 3] DECODE ACK_RESULT task=305 attempt=1 bytes=14
+[2026-12-19 00:15:04.106052] [Worker 3] ACK_RESULT task=305
+[2026-12-19 00:15:04.109736] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:04.114062] [Worker 3] DECODE TASK_DISPATCH task=309 attempt=1 bytes=25
+[2026-12-19 00:15:04.116747] [Worker 3] Task 309: 309 + 618 = 927
+[2026-12-19 00:15:04.122780] [Worker 3] SEND TASK_RESULT task=309 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:04.316674] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:04.318342] [Worker 3] DECODE ACK_RESULT task=309 attempt=1 bytes=14
+[2026-12-19 00:15:04.319673] [Worker 3] ACK_RESULT task=309
+[2026-12-19 00:15:04.320831] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:04.321952] [Worker 3] DECODE TASK_DISPATCH task=313 attempt=1 bytes=25
+[2026-12-19 00:15:04.323204] [Worker 3] Task 313: 313 + 626 = 939
+[2026-12-19 00:15:04.324380] [Worker 3] SEND TASK_RESULT task=313 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:04.479518] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:04.492882] [Worker 3] DECODE ACK_RESULT task=313 attempt=1 bytes=14
+[2026-12-19 00:15:04.495804] [Worker 3] ACK_RESULT task=313
+[2026-12-19 00:15:04.497546] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:04.499253] [Worker 3] DECODE TASK_DISPATCH task=317 attempt=1 bytes=25
+[2026-12-19 00:15:04.500559] [Worker 3] Task 317: 317 + 634 = 951
+[2026-12-19 00:15:04.501894] [Worker 3] SEND TASK_RESULT task=317 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:04.662937] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:04.664938] [Worker 3] DECODE ACK_RESULT task=317 attempt=1 bytes=14
+[2026-12-19 00:15:04.666266] [Worker 3] ACK_RESULT task=317
+[2026-12-19 00:15:04.667924] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:04.670591] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:04.673865] [Worker 3] DECODE TASK_DISPATCH task=322 attempt=1 bytes=25
+[2026-12-19 00:15:04.677370] [Worker 3] Task 322: 322 + 644 = 966
+[2026-12-19 00:15:04.680711] [Worker 3] SEND TASK_RESULT task=322 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:04.888226] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:04.895489] [Worker 3] DECODE ACK_RESULT task=322 attempt=1 bytes=14
+[2026-12-19 00:15:04.898861] [Worker 3] ACK_RESULT task=322
+[2026-12-19 00:15:04.912529] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:04.918071] [Worker 3] DECODE TASK_DISPATCH task=326 attempt=1 bytes=25
+[2026-12-19 00:15:04.924910] [Worker 3] Task 326: 326 + 652 = 978
+[2026-12-19 00:15:04.928655] [Worker 3] SEND TASK_RESULT task=326 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:05.158747] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:05.160225] [Worker 3] DECODE ACK_RESULT task=326 attempt=1 bytes=14
+[2026-12-19 00:15:05.161740] [Worker 3] ACK_RESULT task=326
+[2026-12-19 00:15:05.168678] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:05.170349] [Worker 3] DECODE TASK_DISPATCH task=330 attempt=1 bytes=25
+[2026-12-19 00:15:05.172757] [Worker 3] Task 330: 330 + 660 = 990
+[2026-12-19 00:15:05.174888] [Worker 3] SEND TASK_RESULT task=330 attempt=1 bytes=21 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:05.338164] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:05.340287] [Worker 3] DECODE ACK_RESULT task=330 attempt=1 bytes=14
+[2026-12-19 00:15:05.342098] [Worker 3] ACK_RESULT task=330
+[2026-12-19 00:15:05.343944] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:05.345970] [Worker 3] DECODE TASK_DISPATCH task=334 attempt=1 bytes=25
+[2026-12-19 00:15:05.347925] [Worker 3] Task 334: 334 + 668 = 1002
+[2026-12-19 00:15:05.349751] [Worker 3] SEND TASK_RESULT task=334 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:05.505621] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:05.513089] [Worker 3] DECODE ACK_RESULT task=334 attempt=1 bytes=14
+[2026-12-19 00:15:05.516491] [Worker 3] ACK_RESULT task=334
+[2026-12-19 00:15:05.524529] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:05.529678] [Worker 3] DECODE TASK_DISPATCH task=338 attempt=1 bytes=25
+[2026-12-19 00:15:05.533693] [Worker 3] Task 338: 338 + 676 = 1014
+[2026-12-19 00:15:05.537720] [Worker 3] SEND TASK_RESULT task=338 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:05.697396] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:05.700515] [Worker 3] DECODE ACK_RESULT task=338 attempt=1 bytes=14
+[2026-12-19 00:15:05.703783] [Worker 3] ACK_RESULT task=338
+[2026-12-19 00:15:05.706235] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:05.708244] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:05.710437] [Worker 3] DECODE TASK_DISPATCH task=342 attempt=1 bytes=25
+[2026-12-19 00:15:05.712661] [Worker 3] Task 342: 342 + 684 = 1026
+[2026-12-19 00:15:05.715075] [Worker 3] SEND TASK_RESULT task=342 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:05.880977] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:05.883789] [Worker 3] DECODE ACK_RESULT task=342 attempt=1 bytes=14
+[2026-12-19 00:15:05.886617] [Worker 3] ACK_RESULT task=342
+[2026-12-19 00:15:05.889841] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:05.891241] [Worker 3] DECODE TASK_DISPATCH task=346 attempt=1 bytes=25
+[2026-12-19 00:15:05.893366] [Worker 3] Task 346: 346 + 692 = 1038
+[2026-12-19 00:15:05.897522] [Worker 3] SEND TASK_RESULT task=346 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:06.055905] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:06.058377] [Worker 3] DECODE ACK_RESULT task=346 attempt=1 bytes=14
+[2026-12-19 00:15:06.062724] [Worker 3] ACK_RESULT task=346
+[2026-12-19 00:15:06.065134] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:06.066736] [Worker 3] DECODE TASK_DISPATCH task=350 attempt=1 bytes=25
+[2026-12-19 00:15:06.067860] [Worker 3] Task 350: 350 + 700 = 1050
+[2026-12-19 00:15:06.070397] [Worker 3] SEND TASK_RESULT task=350 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:06.230264] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:06.235083] [Worker 3] DECODE ACK_RESULT task=350 attempt=1 bytes=14
+[2026-12-19 00:15:06.238635] [Worker 3] ACK_RESULT task=350
+[2026-12-19 00:15:06.243930] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:06.248984] [Worker 3] DECODE TASK_DISPATCH task=354 attempt=1 bytes=25
+[2026-12-19 00:15:06.252290] [Worker 3] Task 354: 354 + 708 = 1062
+[2026-12-19 00:15:06.255468] [Worker 3] SEND TASK_RESULT task=354 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:06.435752] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:06.438930] [Worker 3] DECODE ACK_RESULT task=354 attempt=1 bytes=14
+[2026-12-19 00:15:06.441111] [Worker 3] ACK_RESULT task=354
+[2026-12-19 00:15:06.443256] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:06.444852] [Worker 3] DECODE TASK_DISPATCH task=358 attempt=1 bytes=25
+[2026-12-19 00:15:06.446125] [Worker 3] Task 358: 358 + 716 = 1074
+[2026-12-19 00:15:06.447780] [Worker 3] SEND TASK_RESULT task=358 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:06.602774] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:06.609846] [Worker 3] DECODE ACK_RESULT task=358 attempt=1 bytes=14
+[2026-12-19 00:15:06.614398] [Worker 3] ACK_RESULT task=358
+[2026-12-19 00:15:06.618867] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:06.622208] [Worker 3] DECODE TASK_DISPATCH task=362 attempt=1 bytes=25
+[2026-12-19 00:15:06.625362] [Worker 3] Task 362: 362 + 724 = 1086
+[2026-12-19 00:15:06.631746] [Worker 3] SEND TASK_RESULT task=362 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:06.828553] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:06.829799] [Worker 3] DECODE ACK_RESULT task=362 attempt=1 bytes=14
+[2026-12-19 00:15:06.830866] [Worker 3] ACK_RESULT task=362
+[2026-12-19 00:15:06.831889] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:06.833476] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:06.834298] [Worker 3] DECODE TASK_DISPATCH task=366 attempt=1 bytes=25
+[2026-12-19 00:15:06.835318] [Worker 3] Task 366: 366 + 732 = 1098
+[2026-12-19 00:15:06.836142] [Worker 3] SEND TASK_RESULT task=366 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:06.990141] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:06.995143] [Worker 3] DECODE ACK_RESULT task=366 attempt=1 bytes=14
+[2026-12-19 00:15:06.998324] [Worker 3] ACK_RESULT task=366
+[2026-12-19 00:15:07.000728] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:07.002741] [Worker 3] DECODE TASK_DISPATCH task=370 attempt=1 bytes=25
+[2026-12-19 00:15:07.004501] [Worker 3] Task 370: 370 + 740 = 1110
+[2026-12-19 00:15:07.006274] [Worker 3] SEND TASK_RESULT task=370 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:07.168099] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:07.172751] [Worker 3] DECODE ACK_RESULT task=370 attempt=1 bytes=14
+[2026-12-19 00:15:07.176455] [Worker 3] ACK_RESULT task=370
+[2026-12-19 00:15:07.180120] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:07.188945] [Worker 3] DECODE TASK_DISPATCH task=374 attempt=1 bytes=25
+[2026-12-19 00:15:07.198326] [Worker 3] Task 374: 374 + 748 = 1122
+[2026-12-19 00:15:07.201868] [Worker 3] SEND TASK_RESULT task=374 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:07.568819] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:07.570232] [Worker 3] DECODE ACK_RESULT task=374 attempt=1 bytes=14
+[2026-12-19 00:15:07.571156] [Worker 3] ACK_RESULT task=374
+[2026-12-19 00:15:07.572036] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:07.572986] [Worker 3] DECODE TASK_DISPATCH task=378 attempt=1 bytes=25
+[2026-12-19 00:15:07.574063] [Worker 3] Task 378: 378 + 756 = 1134
+[2026-12-19 00:15:07.575052] [Worker 3] SEND TASK_RESULT task=378 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:07.730742] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:07.732254] [Worker 3] DECODE ACK_RESULT task=378 attempt=1 bytes=14
+[2026-12-19 00:15:07.733072] [Worker 3] ACK_RESULT task=378
+[2026-12-19 00:15:07.734578] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:07.736324] [Worker 3] DECODE TASK_DISPATCH task=382 attempt=1 bytes=25
+[2026-12-19 00:15:07.736936] [Worker 3] Task 382: 382 + 764 = 1146
+[2026-12-19 00:15:07.737571] [Worker 3] SEND TASK_RESULT task=382 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:07.890071] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:07.891056] [Worker 3] DECODE ACK_RESULT task=382 attempt=1 bytes=14
+[2026-12-19 00:15:07.891660] [Worker 3] ACK_RESULT task=382
+[2026-12-19 00:15:07.892525] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:07.893171] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:07.893940] [Worker 3] DECODE TASK_DISPATCH task=386 attempt=1 bytes=25
+[2026-12-19 00:15:07.895024] [Worker 3] Task 386: 386 + 772 = 1158
+[2026-12-19 00:15:07.895717] [Worker 3] SEND TASK_RESULT task=386 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:08.049453] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:08.050014] [Worker 3] DECODE ACK_RESULT task=386 attempt=1 bytes=14
+[2026-12-19 00:15:08.050875] [Worker 3] ACK_RESULT task=386
+[2026-12-19 00:15:08.051755] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:08.052237] [Worker 3] DECODE TASK_DISPATCH task=390 attempt=1 bytes=25
+[2026-12-19 00:15:08.052761] [Worker 3] Task 390: 390 + 780 = 1170
+[2026-12-19 00:15:08.053225] [Worker 3] SEND TASK_RESULT task=390 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:08.205724] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:08.206569] [Worker 3] DECODE ACK_RESULT task=390 attempt=1 bytes=14
+[2026-12-19 00:15:08.207136] [Worker 3] ACK_RESULT task=390
+[2026-12-19 00:15:08.207767] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:08.208428] [Worker 3] DECODE TASK_DISPATCH task=394 attempt=1 bytes=25
+[2026-12-19 00:15:08.208998] [Worker 3] Task 394: 394 + 788 = 1182
+[2026-12-19 00:15:08.209910] [Worker 3] SEND TASK_RESULT task=394 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:08.362704] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:08.363555] [Worker 3] DECODE ACK_RESULT task=394 attempt=1 bytes=14
+[2026-12-19 00:15:08.364588] [Worker 3] ACK_RESULT task=394
+[2026-12-19 00:15:08.365145] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:08.366222] [Worker 3] DECODE TASK_DISPATCH task=398 attempt=1 bytes=25
+[2026-12-19 00:15:08.366787] [Worker 3] Task 398: 398 + 796 = 1194
+[2026-12-19 00:15:08.367338] [Worker 3] SEND TASK_RESULT task=398 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:08.520004] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:08.521795] [Worker 3] DECODE ACK_RESULT task=398 attempt=1 bytes=14
+[2026-12-19 00:15:08.523616] [Worker 3] ACK_RESULT task=398
+[2026-12-19 00:15:08.525842] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:08.528136] [Worker 3] DECODE TASK_DISPATCH task=402 attempt=1 bytes=25
+[2026-12-19 00:15:08.533329] [Worker 3] Task 402: 402 + 804 = 1206
+[2026-12-19 00:15:08.535244] [Worker 3] SEND TASK_RESULT task=402 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:08.698443] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:08.699221] [Worker 3] DECODE ACK_RESULT task=402 attempt=1 bytes=14
+[2026-12-19 00:15:08.699734] [Worker 3] ACK_RESULT task=402
+[2026-12-19 00:15:08.700717] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:08.701141] [Worker 3] DECODE TASK_DISPATCH task=406 attempt=1 bytes=25
+[2026-12-19 00:15:08.701658] [Worker 3] Task 406: 406 + 812 = 1218
+[2026-12-19 00:15:08.702144] [Worker 3] SEND TASK_RESULT task=406 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:08.854491] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:08.855199] [Worker 3] DECODE ACK_RESULT task=406 attempt=1 bytes=14
+[2026-12-19 00:15:08.855779] [Worker 3] ACK_RESULT task=406
+[2026-12-19 00:15:08.856570] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:08.857198] [Worker 3] DECODE TASK_DISPATCH task=410 attempt=1 bytes=25
+[2026-12-19 00:15:08.857805] [Worker 3] Task 410: 410 + 820 = 1230
+[2026-12-19 00:15:08.858381] [Worker 3] SEND TASK_RESULT task=410 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:09.011099] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:09.015419] [Worker 3] DECODE ACK_RESULT task=410 attempt=1 bytes=14
+[2026-12-19 00:15:09.018251] [Worker 3] ACK_RESULT task=410
+[2026-12-19 00:15:09.021167] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:09.022889] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:09.025545] [Worker 3] DECODE TASK_DISPATCH task=414 attempt=1 bytes=25
+[2026-12-19 00:15:09.026829] [Worker 3] Task 414: 414 + 828 = 1242
+[2026-12-19 00:15:09.029939] [Worker 3] SEND TASK_RESULT task=414 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:09.208395] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:09.210707] [Worker 3] DECODE ACK_RESULT task=414 attempt=1 bytes=14
+[2026-12-19 00:15:09.212111] [Worker 3] ACK_RESULT task=414
+[2026-12-19 00:15:09.214514] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:09.215687] [Worker 3] DECODE TASK_DISPATCH task=418 attempt=1 bytes=25
+[2026-12-19 00:15:09.216706] [Worker 3] Task 418: 418 + 836 = 1254
+[2026-12-19 00:15:09.217836] [Worker 3] SEND TASK_RESULT task=418 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:09.381891] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:09.383841] [Worker 3] DECODE ACK_RESULT task=418 attempt=1 bytes=14
+[2026-12-19 00:15:09.385619] [Worker 3] ACK_RESULT task=418
+[2026-12-19 00:15:09.387570] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:09.389925] [Worker 3] DECODE TASK_DISPATCH task=422 attempt=1 bytes=25
+[2026-12-19 00:15:09.393563] [Worker 3] Task 422: 422 + 844 = 1266
+[2026-12-19 00:15:09.395155] [Worker 3] SEND TASK_RESULT task=422 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:09.551281] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:09.553614] [Worker 3] DECODE ACK_RESULT task=422 attempt=1 bytes=14
+[2026-12-19 00:15:09.555929] [Worker 3] ACK_RESULT task=422
+[2026-12-19 00:15:09.557325] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:09.559249] [Worker 3] DECODE TASK_DISPATCH task=426 attempt=1 bytes=25
+[2026-12-19 00:15:09.562834] [Worker 3] Task 426: 426 + 852 = 1278
+[2026-12-19 00:15:09.564317] [Worker 3] SEND TASK_RESULT task=426 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:09.724428] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:09.725631] [Worker 3] DECODE ACK_RESULT task=426 attempt=1 bytes=14
+[2026-12-19 00:15:09.726534] [Worker 3] ACK_RESULT task=426
+[2026-12-19 00:15:09.731601] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:09.732655] [Worker 3] DECODE TASK_DISPATCH task=430 attempt=1 bytes=25
+[2026-12-19 00:15:09.733551] [Worker 3] Task 430: 430 + 860 = 1290
+[2026-12-19 00:15:09.734348] [Worker 3] SEND TASK_RESULT task=430 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:09.890013] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:09.891252] [Worker 3] DECODE ACK_RESULT task=430 attempt=1 bytes=14
+[2026-12-19 00:15:09.892105] [Worker 3] ACK_RESULT task=430
+[2026-12-19 00:15:09.893745] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:09.895035] [Worker 3] DECODE TASK_DISPATCH task=434 attempt=1 bytes=25
+[2026-12-19 00:15:09.896385] [Worker 3] Task 434: 434 + 868 = 1302
+[2026-12-19 00:15:09.897814] [Worker 3] SEND TASK_RESULT task=434 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:10.053438] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:10.055161] [Worker 3] DECODE ACK_RESULT task=434 attempt=1 bytes=14
+[2026-12-19 00:15:10.059754] [Worker 3] ACK_RESULT task=434
+[2026-12-19 00:15:10.062583] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:10.066451] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:10.069676] [Worker 3] DECODE TASK_DISPATCH task=438 attempt=1 bytes=25
+[2026-12-19 00:15:10.071141] [Worker 3] Task 438: 438 + 876 = 1314
+[2026-12-19 00:15:10.072170] [Worker 3] SEND TASK_RESULT task=438 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:10.230546] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:10.232785] [Worker 3] DECODE ACK_RESULT task=438 attempt=1 bytes=14
+[2026-12-19 00:15:10.233544] [Worker 3] ACK_RESULT task=438
+[2026-12-19 00:15:10.234540] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:10.235269] [Worker 3] DECODE TASK_DISPATCH task=442 attempt=1 bytes=25
+[2026-12-19 00:15:10.235896] [Worker 3] Task 442: 442 + 884 = 1326
+[2026-12-19 00:15:10.236496] [Worker 3] SEND TASK_RESULT task=442 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:10.388963] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:10.389996] [Worker 3] DECODE ACK_RESULT task=442 attempt=1 bytes=14
+[2026-12-19 00:15:10.390694] [Worker 3] ACK_RESULT task=442
+[2026-12-19 00:15:10.391684] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:10.392333] [Worker 3] DECODE TASK_DISPATCH task=446 attempt=1 bytes=25
+[2026-12-19 00:15:10.394238] [Worker 3] Task 446: 446 + 892 = 1338
+[2026-12-19 00:15:10.395001] [Worker 3] SEND TASK_RESULT task=446 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:10.551620] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:10.554071] [Worker 3] DECODE ACK_RESULT task=446 attempt=1 bytes=14
+[2026-12-19 00:15:10.554951] [Worker 3] ACK_RESULT task=446
+[2026-12-19 00:15:10.555640] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:10.556462] [Worker 3] DECODE TASK_DISPATCH task=450 attempt=1 bytes=25
+[2026-12-19 00:15:10.558126] [Worker 3] Task 450: 450 + 900 = 1350
+[2026-12-19 00:15:10.560989] [Worker 3] SEND TASK_RESULT task=450 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:10.724881] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:10.728721] [Worker 3] DECODE ACK_RESULT task=450 attempt=1 bytes=14
+[2026-12-19 00:15:10.730718] [Worker 3] ACK_RESULT task=450
+[2026-12-19 00:15:10.734037] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:10.735717] [Worker 3] DECODE TASK_DISPATCH task=454 attempt=1 bytes=25
+[2026-12-19 00:15:10.738864] [Worker 3] Task 454: 454 + 908 = 1362
+[2026-12-19 00:15:10.748564] [Worker 3] SEND TASK_RESULT task=454 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:10.918387] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:10.919287] [Worker 3] DECODE ACK_RESULT task=454 attempt=1 bytes=14
+[2026-12-19 00:15:10.919789] [Worker 3] ACK_RESULT task=454
+[2026-12-19 00:15:10.923519] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:10.924155] [Worker 3] DECODE TASK_DISPATCH task=458 attempt=1 bytes=25
+[2026-12-19 00:15:10.925194] [Worker 3] Task 458: 458 + 916 = 1374
+[2026-12-19 00:15:10.925678] [Worker 3] SEND TASK_RESULT task=458 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:11.078697] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:11.079388] [Worker 3] DECODE ACK_RESULT task=458 attempt=1 bytes=14
+[2026-12-19 00:15:11.079982] [Worker 3] ACK_RESULT task=458
+[2026-12-19 00:15:11.080651] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:11.081307] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:11.081967] [Worker 3] DECODE TASK_DISPATCH task=462 attempt=1 bytes=25
+[2026-12-19 00:15:11.082731] [Worker 3] Task 462: 462 + 924 = 1386
+[2026-12-19 00:15:11.083313] [Worker 3] SEND TASK_RESULT task=462 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:11.236314] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:11.248455] [Worker 3] DECODE ACK_RESULT task=462 attempt=1 bytes=14
+[2026-12-19 00:15:11.258049] [Worker 3] ACK_RESULT task=462
+[2026-12-19 00:15:11.266925] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:11.274757] [Worker 3] DECODE TASK_DISPATCH task=466 attempt=1 bytes=25
+[2026-12-19 00:15:11.276885] [Worker 3] Task 466: 466 + 932 = 1398
+[2026-12-19 00:15:11.279105] [Worker 3] SEND TASK_RESULT task=466 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:11.458080] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:11.462392] [Worker 3] DECODE ACK_RESULT task=466 attempt=1 bytes=14
+[2026-12-19 00:15:11.464864] [Worker 3] ACK_RESULT task=466
+[2026-12-19 00:15:11.467711] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:11.470646] [Worker 3] DECODE TASK_DISPATCH task=470 attempt=1 bytes=25
+[2026-12-19 00:15:11.473039] [Worker 3] Task 470: 470 + 940 = 1410
+[2026-12-19 00:15:11.476707] [Worker 3] SEND TASK_RESULT task=470 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:11.640790] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:11.646129] [Worker 3] DECODE ACK_RESULT task=470 attempt=1 bytes=14
+[2026-12-19 00:15:11.648483] [Worker 3] ACK_RESULT task=470
+[2026-12-19 00:15:11.651824] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:11.653716] [Worker 3] DECODE TASK_DISPATCH task=474 attempt=1 bytes=25
+[2026-12-19 00:15:11.655923] [Worker 3] Task 474: 474 + 948 = 1422
+[2026-12-19 00:15:11.657894] [Worker 3] SEND TASK_RESULT task=474 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:11.829453] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:11.833868] [Worker 3] DECODE ACK_RESULT task=474 attempt=1 bytes=14
+[2026-12-19 00:15:11.839010] [Worker 3] ACK_RESULT task=474
+[2026-12-19 00:15:11.842039] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:11.852704] [Worker 3] DECODE TASK_DISPATCH task=478 attempt=1 bytes=25
+[2026-12-19 00:15:11.857030] [Worker 3] Task 478: 478 + 956 = 1434
+[2026-12-19 00:15:11.861407] [Worker 3] SEND TASK_RESULT task=478 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:12.032007] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:12.036503] [Worker 3] DECODE ACK_RESULT task=478 attempt=1 bytes=14
+[2026-12-19 00:15:12.040438] [Worker 3] ACK_RESULT task=478
+[2026-12-19 00:15:12.045152] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:12.052540] [Worker 3] DECODE TASK_DISPATCH task=482 attempt=1 bytes=25
+[2026-12-19 00:15:12.057402] [Worker 3] Task 482: 482 + 964 = 1446
+[2026-12-19 00:15:12.061075] [Worker 3] SEND TASK_RESULT task=482 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:12.243452] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:12.245650] [Worker 3] DECODE ACK_RESULT task=482 attempt=1 bytes=14
+[2026-12-19 00:15:12.247829] [Worker 3] ACK_RESULT task=482
+[2026-12-19 00:15:12.249211] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:12.251686] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:12.253374] [Worker 3] DECODE TASK_DISPATCH task=486 attempt=1 bytes=25
+[2026-12-19 00:15:12.255599] [Worker 3] Task 486: 486 + 972 = 1458
+[2026-12-19 00:15:12.257675] [Worker 3] SEND TASK_RESULT task=486 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:12.416492] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:12.435522] [Worker 3] DECODE ACK_RESULT task=486 attempt=1 bytes=14
+[2026-12-19 00:15:12.441746] [Worker 3] ACK_RESULT task=486
+[2026-12-19 00:15:12.451233] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:12.477090] [Worker 3] DECODE TASK_DISPATCH task=490 attempt=1 bytes=25
+[2026-12-19 00:15:12.480960] [Worker 3] Task 490: 490 + 980 = 1470
+[2026-12-19 00:15:12.486164] [Worker 3] SEND TASK_RESULT task=490 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:12.675121] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:12.678414] [Worker 3] DECODE ACK_RESULT task=490 attempt=1 bytes=14
+[2026-12-19 00:15:12.680462] [Worker 3] ACK_RESULT task=490
+[2026-12-19 00:15:12.681548] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:12.683208] [Worker 3] DECODE TASK_DISPATCH task=494 attempt=1 bytes=25
+[2026-12-19 00:15:12.684394] [Worker 3] Task 494: 494 + 988 = 1482
+[2026-12-19 00:15:12.688179] [Worker 3] SEND TASK_RESULT task=494 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:12.842132] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:12.849973] [Worker 3] DECODE ACK_RESULT task=494 attempt=1 bytes=14
+[2026-12-19 00:15:12.854796] [Worker 3] ACK_RESULT task=494
+[2026-12-19 00:15:12.859632] [Worker 3] RECV datagram bytes=25 src=server
+[2026-12-19 00:15:12.860941] [Worker 3] DECODE TASK_DISPATCH task=498 attempt=1 bytes=25
+[2026-12-19 00:15:12.862664] [Worker 3] Task 498: 498 + 996 = 1494
+[2026-12-19 00:15:12.865772] [Worker 3] SEND TASK_RESULT task=498 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:13.036160] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:13.038807] [Worker 3] DECODE ACK_RESULT task=498 attempt=1 bytes=14
+[2026-12-19 00:15:13.041568] [Worker 3] ACK_RESULT task=498
+[2026-12-19 00:15:13.043137] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:13.044502] [Worker 3] DECODE TASK_DISPATCH task=502 attempt=1 bytes=26
+[2026-12-19 00:15:13.045923] [Worker 3] Task 502: 502 + 1004 = 1506
+[2026-12-19 00:15:13.047229] [Worker 3] SEND TASK_RESULT task=502 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:13.211605] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:13.212813] [Worker 3] DECODE ACK_RESULT task=502 attempt=1 bytes=14
+[2026-12-19 00:15:13.214088] [Worker 3] ACK_RESULT task=502
+[2026-12-19 00:15:13.216113] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:13.218943] [Worker 3] DECODE TASK_DISPATCH task=506 attempt=1 bytes=26
+[2026-12-19 00:15:13.221490] [Worker 3] Task 506: 506 + 1012 = 1518
+[2026-12-19 00:15:13.223721] [Worker 3] SEND TASK_RESULT task=506 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:13.380020] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:13.382570] [Worker 3] DECODE ACK_RESULT task=506 attempt=1 bytes=14
+[2026-12-19 00:15:13.384186] [Worker 3] ACK_RESULT task=506
+[2026-12-19 00:15:13.386781] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:13.390459] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:13.400154] [Worker 3] DECODE TASK_DISPATCH task=510 attempt=1 bytes=26
+[2026-12-19 00:15:13.410350] [Worker 3] Task 510: 510 + 1020 = 1530
+[2026-12-19 00:15:13.412346] [Worker 3] SEND TASK_RESULT task=510 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:13.591872] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:13.596905] [Worker 3] DECODE ACK_RESULT task=510 attempt=1 bytes=14
+[2026-12-19 00:15:13.598842] [Worker 3] ACK_RESULT task=510
+[2026-12-19 00:15:13.600182] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:13.602095] [Worker 3] DECODE TASK_DISPATCH task=514 attempt=1 bytes=26
+[2026-12-19 00:15:13.604368] [Worker 3] Task 514: 514 + 1028 = 1542
+[2026-12-19 00:15:13.607410] [Worker 3] SEND TASK_RESULT task=514 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:13.773882] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:13.776515] [Worker 3] DECODE ACK_RESULT task=514 attempt=1 bytes=14
+[2026-12-19 00:15:13.779006] [Worker 3] ACK_RESULT task=514
+[2026-12-19 00:15:13.781984] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:13.784811] [Worker 3] DECODE TASK_DISPATCH task=518 attempt=1 bytes=26
+[2026-12-19 00:15:13.787489] [Worker 3] Task 518: 518 + 1036 = 1554
+[2026-12-19 00:15:13.790527] [Worker 3] SEND TASK_RESULT task=518 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:13.969616] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:13.970742] [Worker 3] DECODE ACK_RESULT task=518 attempt=1 bytes=14
+[2026-12-19 00:15:13.972295] [Worker 3] ACK_RESULT task=518
+[2026-12-19 00:15:13.978425] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:13.981061] [Worker 3] DECODE TASK_DISPATCH task=522 attempt=1 bytes=26
+[2026-12-19 00:15:13.983345] [Worker 3] Task 522: 522 + 1044 = 1566
+[2026-12-19 00:15:13.986779] [Worker 3] SEND TASK_RESULT task=522 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:14.150184] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:14.154206] [Worker 3] DECODE ACK_RESULT task=522 attempt=1 bytes=14
+[2026-12-19 00:15:14.156718] [Worker 3] ACK_RESULT task=522
+[2026-12-19 00:15:14.159708] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:14.162651] [Worker 3] DECODE TASK_DISPATCH task=526 attempt=1 bytes=26
+[2026-12-19 00:15:14.165919] [Worker 3] Task 526: 526 + 1052 = 1578
+[2026-12-19 00:15:14.169287] [Worker 3] SEND TASK_RESULT task=526 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:14.329546] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:14.338900] [Worker 3] DECODE ACK_RESULT task=526 attempt=1 bytes=14
+[2026-12-19 00:15:14.347707] [Worker 3] ACK_RESULT task=526
+[2026-12-19 00:15:14.351396] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:14.358891] [Worker 3] DECODE TASK_DISPATCH task=530 attempt=1 bytes=26
+[2026-12-19 00:15:14.362473] [Worker 3] Task 530: 530 + 1060 = 1590
+[2026-12-19 00:15:14.363572] [Worker 3] SEND TASK_RESULT task=530 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:14.517892] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:14.519565] [Worker 3] DECODE ACK_RESULT task=530 attempt=1 bytes=14
+[2026-12-19 00:15:14.520954] [Worker 3] ACK_RESULT task=530
+[2026-12-19 00:15:14.524427] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:14.528168] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:14.530937] [Worker 3] DECODE TASK_DISPATCH task=534 attempt=1 bytes=26
+[2026-12-19 00:15:14.534496] [Worker 3] Task 534: 534 + 1068 = 1602
+[2026-12-19 00:15:14.535797] [Worker 3] SEND TASK_RESULT task=534 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:14.693957] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:14.695768] [Worker 3] DECODE ACK_RESULT task=534 attempt=1 bytes=14
+[2026-12-19 00:15:14.699237] [Worker 3] ACK_RESULT task=534
+[2026-12-19 00:15:14.710061] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:14.713322] [Worker 3] DECODE TASK_DISPATCH task=538 attempt=1 bytes=26
+[2026-12-19 00:15:14.714990] [Worker 3] Task 538: 538 + 1076 = 1614
+[2026-12-19 00:15:14.716713] [Worker 3] SEND TASK_RESULT task=538 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:14.875549] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:14.877607] [Worker 3] DECODE ACK_RESULT task=538 attempt=1 bytes=14
+[2026-12-19 00:15:14.879383] [Worker 3] ACK_RESULT task=538
+[2026-12-19 00:15:14.881332] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:14.886574] [Worker 3] DECODE TASK_DISPATCH task=542 attempt=1 bytes=26
+[2026-12-19 00:15:14.888903] [Worker 3] Task 542: 542 + 1084 = 1626
+[2026-12-19 00:15:14.890725] [Worker 3] SEND TASK_RESULT task=542 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:15.053891] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:15.062410] [Worker 3] DECODE ACK_RESULT task=542 attempt=1 bytes=14
+[2026-12-19 00:15:15.068828] [Worker 3] ACK_RESULT task=542
+[2026-12-19 00:15:15.076439] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:15.083990] [Worker 3] DECODE TASK_DISPATCH task=546 attempt=1 bytes=26
+[2026-12-19 00:15:15.086990] [Worker 3] Task 546: 546 + 1092 = 1638
+[2026-12-19 00:15:15.090609] [Worker 3] SEND TASK_RESULT task=546 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:15.266457] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:15.271930] [Worker 3] DECODE ACK_RESULT task=546 attempt=1 bytes=14
+[2026-12-19 00:15:15.276514] [Worker 3] ACK_RESULT task=546
+[2026-12-19 00:15:15.281096] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:15.286124] [Worker 3] DECODE TASK_DISPATCH task=550 attempt=1 bytes=26
+[2026-12-19 00:15:15.287446] [Worker 3] Task 550: 550 + 1100 = 1650
+[2026-12-19 00:15:15.288541] [Worker 3] SEND TASK_RESULT task=550 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:15.446706] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:15.459322] [Worker 3] DECODE ACK_RESULT task=550 attempt=1 bytes=14
+[2026-12-19 00:15:15.463556] [Worker 3] ACK_RESULT task=550
+[2026-12-19 00:15:15.466132] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:15.467841] [Worker 3] DECODE TASK_DISPATCH task=554 attempt=1 bytes=26
+[2026-12-19 00:15:15.469383] [Worker 3] Task 554: 554 + 1108 = 1662
+[2026-12-19 00:15:15.470572] [Worker 3] SEND TASK_RESULT task=554 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:15.645689] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:15.650124] [Worker 3] DECODE ACK_RESULT task=554 attempt=1 bytes=14
+[2026-12-19 00:15:15.652054] [Worker 3] ACK_RESULT task=554
+[2026-12-19 00:15:15.655443] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:15.658516] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:15.671229] [Worker 3] DECODE TASK_DISPATCH task=558 attempt=1 bytes=26
+[2026-12-19 00:15:15.675910] [Worker 3] Task 558: 558 + 1116 = 1674
+[2026-12-19 00:15:15.683292] [Worker 3] SEND TASK_RESULT task=558 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:15.858425] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:15.864492] [Worker 3] DECODE ACK_RESULT task=558 attempt=1 bytes=14
+[2026-12-19 00:15:15.867783] [Worker 3] ACK_RESULT task=558
+[2026-12-19 00:15:15.873149] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:15.876881] [Worker 3] DECODE TASK_DISPATCH task=562 attempt=1 bytes=26
+[2026-12-19 00:15:15.880227] [Worker 3] Task 562: 562 + 1124 = 1686
+[2026-12-19 00:15:15.883179] [Worker 3] SEND TASK_RESULT task=562 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:16.049496] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:16.059414] [Worker 3] DECODE ACK_RESULT task=562 attempt=1 bytes=14
+[2026-12-19 00:15:16.064023] [Worker 3] ACK_RESULT task=562
+[2026-12-19 00:15:16.067295] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:16.070908] [Worker 3] DECODE TASK_DISPATCH task=566 attempt=1 bytes=26
+[2026-12-19 00:15:16.074851] [Worker 3] Task 566: 566 + 1132 = 1698
+[2026-12-19 00:15:16.083047] [Worker 3] SEND TASK_RESULT task=566 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:16.268077] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:16.273446] [Worker 3] DECODE ACK_RESULT task=566 attempt=1 bytes=14
+[2026-12-19 00:15:16.277160] [Worker 3] ACK_RESULT task=566
+[2026-12-19 00:15:16.279903] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:16.283126] [Worker 3] DECODE TASK_DISPATCH task=570 attempt=1 bytes=26
+[2026-12-19 00:15:16.286875] [Worker 3] Task 570: 570 + 1140 = 1710
+[2026-12-19 00:15:16.289808] [Worker 3] SEND TASK_RESULT task=570 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:16.457391] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:16.464386] [Worker 3] DECODE ACK_RESULT task=570 attempt=1 bytes=14
+[2026-12-19 00:15:16.467852] [Worker 3] ACK_RESULT task=570
+[2026-12-19 00:15:16.470580] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:16.472799] [Worker 3] DECODE TASK_DISPATCH task=574 attempt=1 bytes=26
+[2026-12-19 00:15:16.475311] [Worker 3] Task 574: 574 + 1148 = 1722
+[2026-12-19 00:15:16.478074] [Worker 3] SEND TASK_RESULT task=574 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:16.641752] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:16.644481] [Worker 3] DECODE ACK_RESULT task=574 attempt=1 bytes=14
+[2026-12-19 00:15:16.646281] [Worker 3] ACK_RESULT task=574
+[2026-12-19 00:15:16.658802] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:16.663586] [Worker 3] DECODE TASK_DISPATCH task=578 attempt=1 bytes=26
+[2026-12-19 00:15:16.665566] [Worker 3] Task 578: 578 + 1156 = 1734
+[2026-12-19 00:15:16.667280] [Worker 3] SEND TASK_RESULT task=578 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:16.668809] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:16.826074] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:16.832322] [Worker 3] DECODE ACK_RESULT task=578 attempt=1 bytes=14
+[2026-12-19 00:15:16.839065] [Worker 3] ACK_RESULT task=578
+[2026-12-19 00:15:16.846617] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:16.849441] [Worker 3] DECODE TASK_DISPATCH task=582 attempt=1 bytes=26
+[2026-12-19 00:15:16.851642] [Worker 3] Task 582: 582 + 1164 = 1746
+[2026-12-19 00:15:16.853830] [Worker 3] SEND TASK_RESULT task=582 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:17.017402] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:17.021468] [Worker 3] DECODE ACK_RESULT task=582 attempt=1 bytes=14
+[2026-12-19 00:15:17.024161] [Worker 3] ACK_RESULT task=582
+[2026-12-19 00:15:17.027973] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:17.032025] [Worker 3] DECODE TASK_DISPATCH task=586 attempt=1 bytes=26
+[2026-12-19 00:15:17.036337] [Worker 3] Task 586: 586 + 1172 = 1758
+[2026-12-19 00:15:17.040618] [Worker 3] SEND TASK_RESULT task=586 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:17.216933] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:17.221014] [Worker 3] DECODE ACK_RESULT task=586 attempt=1 bytes=14
+[2026-12-19 00:15:17.223534] [Worker 3] ACK_RESULT task=586
+[2026-12-19 00:15:17.225849] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:17.227966] [Worker 3] DECODE TASK_DISPATCH task=590 attempt=1 bytes=26
+[2026-12-19 00:15:17.229844] [Worker 3] Task 590: 590 + 1180 = 1770
+[2026-12-19 00:15:17.231511] [Worker 3] SEND TASK_RESULT task=590 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:17.387957] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:17.391333] [Worker 3] DECODE ACK_RESULT task=590 attempt=1 bytes=14
+[2026-12-19 00:15:17.393444] [Worker 3] ACK_RESULT task=590
+[2026-12-19 00:15:17.395377] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:17.397141] [Worker 3] DECODE TASK_DISPATCH task=594 attempt=1 bytes=26
+[2026-12-19 00:15:17.398977] [Worker 3] Task 594: 594 + 1188 = 1782
+[2026-12-19 00:15:17.400814] [Worker 3] SEND TASK_RESULT task=594 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:17.560185] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:17.565194] [Worker 3] DECODE ACK_RESULT task=594 attempt=1 bytes=14
+[2026-12-19 00:15:17.567590] [Worker 3] ACK_RESULT task=594
+[2026-12-19 00:15:17.570192] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:17.572759] [Worker 3] DECODE TASK_DISPATCH task=598 attempt=1 bytes=26
+[2026-12-19 00:15:17.574771] [Worker 3] Task 598: 598 + 1196 = 1794
+[2026-12-19 00:15:17.576601] [Worker 3] SEND TASK_RESULT task=598 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:17.737956] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:17.767549] [Worker 3] DECODE ACK_RESULT task=598 attempt=1 bytes=14
+[2026-12-19 00:15:17.775405] [Worker 3] ACK_RESULT task=598
+[2026-12-19 00:15:17.781058] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:17.782668] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:17.787671] [Worker 3] DECODE TASK_DISPATCH task=602 attempt=1 bytes=26
+[2026-12-19 00:15:17.806079] [Worker 3] Task 602: 602 + 1204 = 1806
+[2026-12-19 00:15:17.811741] [Worker 3] SEND TASK_RESULT task=602 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:18.049827] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:18.052646] [Worker 3] DECODE ACK_RESULT task=602 attempt=1 bytes=14
+[2026-12-19 00:15:18.055409] [Worker 3] ACK_RESULT task=602
+[2026-12-19 00:15:18.057965] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:18.060499] [Worker 3] DECODE TASK_DISPATCH task=606 attempt=1 bytes=26
+[2026-12-19 00:15:18.062949] [Worker 3] Task 606: 606 + 1212 = 1818
+[2026-12-19 00:15:18.065035] [Worker 3] SEND TASK_RESULT task=606 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:18.226861] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:18.238906] [Worker 3] DECODE ACK_RESULT task=606 attempt=1 bytes=14
+[2026-12-19 00:15:18.242067] [Worker 3] ACK_RESULT task=606
+[2026-12-19 00:15:18.244299] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:18.247235] [Worker 3] DECODE TASK_DISPATCH task=610 attempt=1 bytes=26
+[2026-12-19 00:15:18.253101] [Worker 3] Task 610: 610 + 1220 = 1830
+[2026-12-19 00:15:18.254805] [Worker 3] SEND TASK_RESULT task=610 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:18.414826] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:18.417911] [Worker 3] DECODE ACK_RESULT task=610 attempt=1 bytes=14
+[2026-12-19 00:15:18.421607] [Worker 3] ACK_RESULT task=610
+[2026-12-19 00:15:18.424206] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:18.427073] [Worker 3] DECODE TASK_DISPATCH task=614 attempt=1 bytes=26
+[2026-12-19 00:15:18.430104] [Worker 3] Task 614: 614 + 1228 = 1842
+[2026-12-19 00:15:18.432743] [Worker 3] SEND TASK_RESULT task=614 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:18.600309] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:18.611607] [Worker 3] DECODE ACK_RESULT task=614 attempt=1 bytes=14
+[2026-12-19 00:15:18.613764] [Worker 3] ACK_RESULT task=614
+[2026-12-19 00:15:18.616480] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:18.619362] [Worker 3] DECODE TASK_DISPATCH task=618 attempt=1 bytes=26
+[2026-12-19 00:15:18.622147] [Worker 3] Task 618: 618 + 1236 = 1854
+[2026-12-19 00:15:18.624907] [Worker 3] SEND TASK_RESULT task=618 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:18.798437] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:18.812155] [Worker 3] DECODE ACK_RESULT task=618 attempt=1 bytes=14
+[2026-12-19 00:15:18.814026] [Worker 3] ACK_RESULT task=618
+[2026-12-19 00:15:18.816500] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:18.819847] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:18.827725] [Worker 3] DECODE TASK_DISPATCH task=622 attempt=1 bytes=26
+[2026-12-19 00:15:18.829319] [Worker 3] Task 622: 622 + 1244 = 1866
+[2026-12-19 00:15:18.830263] [Worker 3] SEND TASK_RESULT task=622 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:18.984586] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:18.986080] [Worker 3] DECODE ACK_RESULT task=622 attempt=1 bytes=14
+[2026-12-19 00:15:18.986785] [Worker 3] ACK_RESULT task=622
+[2026-12-19 00:15:18.987418] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:18.988369] [Worker 3] DECODE TASK_DISPATCH task=626 attempt=1 bytes=26
+[2026-12-19 00:15:18.989173] [Worker 3] Task 626: 626 + 1252 = 1878
+[2026-12-19 00:15:18.989877] [Worker 3] SEND TASK_RESULT task=626 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:19.145928] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:19.149339] [Worker 3] DECODE ACK_RESULT task=626 attempt=1 bytes=14
+[2026-12-19 00:15:19.152511] [Worker 3] ACK_RESULT task=626
+[2026-12-19 00:15:19.157646] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:19.160667] [Worker 3] DECODE TASK_DISPATCH task=630 attempt=1 bytes=26
+[2026-12-19 00:15:19.163802] [Worker 3] Task 630: 630 + 1260 = 1890
+[2026-12-19 00:15:19.166266] [Worker 3] SEND TASK_RESULT task=630 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:19.328241] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:19.337094] [Worker 3] DECODE ACK_RESULT task=630 attempt=1 bytes=14
+[2026-12-19 00:15:19.345086] [Worker 3] ACK_RESULT task=630
+[2026-12-19 00:15:19.348144] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:19.350161] [Worker 3] DECODE TASK_DISPATCH task=634 attempt=1 bytes=26
+[2026-12-19 00:15:19.353452] [Worker 3] Task 634: 634 + 1268 = 1902
+[2026-12-19 00:15:19.356284] [Worker 3] SEND TASK_RESULT task=634 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:19.524150] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:19.530474] [Worker 3] DECODE ACK_RESULT task=634 attempt=1 bytes=14
+[2026-12-19 00:15:19.541105] [Worker 3] ACK_RESULT task=634
+[2026-12-19 00:15:19.543851] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:19.546842] [Worker 3] DECODE TASK_DISPATCH task=638 attempt=1 bytes=26
+[2026-12-19 00:15:19.548849] [Worker 3] Task 638: 638 + 1276 = 1914
+[2026-12-19 00:15:19.550550] [Worker 3] SEND TASK_RESULT task=638 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:19.707159] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:19.709470] [Worker 3] DECODE ACK_RESULT task=638 attempt=1 bytes=14
+[2026-12-19 00:15:19.710916] [Worker 3] ACK_RESULT task=638
+[2026-12-19 00:15:19.712241] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:19.713546] [Worker 3] DECODE TASK_DISPATCH task=642 attempt=1 bytes=26
+[2026-12-19 00:15:19.714759] [Worker 3] Task 642: 642 + 1284 = 1926
+[2026-12-19 00:15:19.715894] [Worker 3] SEND TASK_RESULT task=642 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:19.871577] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:19.873800] [Worker 3] DECODE ACK_RESULT task=642 attempt=1 bytes=14
+[2026-12-19 00:15:19.875209] [Worker 3] ACK_RESULT task=642
+[2026-12-19 00:15:19.880045] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:19.884055] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:19.886477] [Worker 3] DECODE TASK_DISPATCH task=646 attempt=1 bytes=26
+[2026-12-19 00:15:19.889568] [Worker 3] Task 646: 646 + 1292 = 1938
+[2026-12-19 00:15:19.892285] [Worker 3] SEND TASK_RESULT task=646 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:20.061598] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:20.063596] [Worker 3] DECODE ACK_RESULT task=646 attempt=1 bytes=14
+[2026-12-19 00:15:20.066346] [Worker 3] ACK_RESULT task=646
+[2026-12-19 00:15:20.070719] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:20.075135] [Worker 3] DECODE TASK_DISPATCH task=650 attempt=1 bytes=26
+[2026-12-19 00:15:20.081062] [Worker 3] Task 650: 650 + 1300 = 1950
+[2026-12-19 00:15:20.083733] [Worker 3] SEND TASK_RESULT task=650 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:20.246325] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:20.247534] [Worker 3] DECODE ACK_RESULT task=650 attempt=1 bytes=14
+[2026-12-19 00:15:20.248284] [Worker 3] ACK_RESULT task=650
+[2026-12-19 00:15:20.251324] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:20.252531] [Worker 3] DECODE TASK_DISPATCH task=654 attempt=1 bytes=26
+[2026-12-19 00:15:20.253235] [Worker 3] Task 654: 654 + 1308 = 1962
+[2026-12-19 00:15:20.254117] [Worker 3] SEND TASK_RESULT task=654 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:20.407029] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:20.430784] [Worker 3] DECODE ACK_RESULT task=654 attempt=1 bytes=14
+[2026-12-19 00:15:20.432868] [Worker 3] ACK_RESULT task=654
+[2026-12-19 00:15:20.436302] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:20.440067] [Worker 3] DECODE TASK_DISPATCH task=658 attempt=1 bytes=26
+[2026-12-19 00:15:20.441895] [Worker 3] Task 658: 658 + 1316 = 1974
+[2026-12-19 00:15:20.446809] [Worker 3] SEND TASK_RESULT task=658 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:20.613948] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:20.616248] [Worker 3] DECODE ACK_RESULT task=658 attempt=1 bytes=14
+[2026-12-19 00:15:20.618052] [Worker 3] ACK_RESULT task=658
+[2026-12-19 00:15:20.619448] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:20.620805] [Worker 3] DECODE TASK_DISPATCH task=662 attempt=1 bytes=26
+[2026-12-19 00:15:20.622712] [Worker 3] Task 662: 662 + 1324 = 1986
+[2026-12-19 00:15:20.624530] [Worker 3] SEND TASK_RESULT task=662 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:20.809499] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:20.810535] [Worker 3] DECODE ACK_RESULT task=662 attempt=1 bytes=14
+[2026-12-19 00:15:20.811251] [Worker 3] ACK_RESULT task=662
+[2026-12-19 00:15:20.817136] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:20.818280] [Worker 3] DECODE TASK_DISPATCH task=666 attempt=1 bytes=26
+[2026-12-19 00:15:20.818918] [Worker 3] Task 666: 666 + 1332 = 1998
+[2026-12-19 00:15:20.819563] [Worker 3] SEND TASK_RESULT task=666 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:20.973340] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:20.983331] [Worker 3] DECODE ACK_RESULT task=666 attempt=1 bytes=14
+[2026-12-19 00:15:20.986868] [Worker 3] ACK_RESULT task=666
+[2026-12-19 00:15:20.991133] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:20.998116] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:20.999569] [Worker 3] DECODE TASK_DISPATCH task=670 attempt=1 bytes=26
+[2026-12-19 00:15:21.001466] [Worker 3] Task 670: 670 + 1340 = 2010
+[2026-12-19 00:15:21.002918] [Worker 3] SEND TASK_RESULT task=670 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:21.218100] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:21.222231] [Worker 3] DECODE ACK_RESULT task=670 attempt=1 bytes=14
+[2026-12-19 00:15:21.227390] [Worker 3] ACK_RESULT task=670
+[2026-12-19 00:15:21.234029] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:21.238071] [Worker 3] DECODE TASK_DISPATCH task=674 attempt=1 bytes=26
+[2026-12-19 00:15:21.243235] [Worker 3] Task 674: 674 + 1348 = 2022
+[2026-12-19 00:15:21.248746] [Worker 3] SEND TASK_RESULT task=674 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:21.431056] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:21.437626] [Worker 3] DECODE ACK_RESULT task=674 attempt=1 bytes=14
+[2026-12-19 00:15:21.439748] [Worker 3] ACK_RESULT task=674
+[2026-12-19 00:15:21.440536] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:21.441262] [Worker 3] DECODE TASK_DISPATCH task=678 attempt=1 bytes=26
+[2026-12-19 00:15:21.444020] [Worker 3] Task 678: 678 + 1356 = 2034
+[2026-12-19 00:15:21.445689] [Worker 3] SEND TASK_RESULT task=678 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:21.602434] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:21.607941] [Worker 3] DECODE ACK_RESULT task=678 attempt=1 bytes=14
+[2026-12-19 00:15:21.611358] [Worker 3] ACK_RESULT task=678
+[2026-12-19 00:15:21.617989] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:21.622322] [Worker 3] DECODE TASK_DISPATCH task=682 attempt=1 bytes=26
+[2026-12-19 00:15:21.629649] [Worker 3] Task 682: 682 + 1364 = 2046
+[2026-12-19 00:15:21.631316] [Worker 3] SEND TASK_RESULT task=682 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:21.794236] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:21.799059] [Worker 3] DECODE ACK_RESULT task=682 attempt=1 bytes=14
+[2026-12-19 00:15:21.801747] [Worker 3] ACK_RESULT task=682
+[2026-12-19 00:15:21.805663] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:21.810476] [Worker 3] DECODE TASK_DISPATCH task=686 attempt=1 bytes=26
+[2026-12-19 00:15:21.814912] [Worker 3] Task 686: 686 + 1372 = 2058
+[2026-12-19 00:15:21.819417] [Worker 3] SEND TASK_RESULT task=686 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:22.011163] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:22.012561] [Worker 3] DECODE ACK_RESULT task=686 attempt=1 bytes=14
+[2026-12-19 00:15:22.013694] [Worker 3] ACK_RESULT task=686
+[2026-12-19 00:15:22.014859] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:22.016031] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:22.017020] [Worker 3] DECODE TASK_DISPATCH task=690 attempt=1 bytes=26
+[2026-12-19 00:15:22.018099] [Worker 3] Task 690: 690 + 1380 = 2070
+[2026-12-19 00:15:22.019051] [Worker 3] SEND TASK_RESULT task=690 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:22.175293] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:22.177172] [Worker 3] DECODE ACK_RESULT task=690 attempt=1 bytes=14
+[2026-12-19 00:15:22.178441] [Worker 3] ACK_RESULT task=690
+[2026-12-19 00:15:22.185578] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:22.187008] [Worker 3] DECODE TASK_DISPATCH task=694 attempt=1 bytes=26
+[2026-12-19 00:15:22.187815] [Worker 3] Task 694: 694 + 1388 = 2082
+[2026-12-19 00:15:22.188573] [Worker 3] SEND TASK_RESULT task=694 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:22.341768] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:22.344693] [Worker 3] DECODE ACK_RESULT task=694 attempt=1 bytes=14
+[2026-12-19 00:15:22.345901] [Worker 3] ACK_RESULT task=694
+[2026-12-19 00:15:22.348014] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:22.349036] [Worker 3] DECODE TASK_DISPATCH task=698 attempt=1 bytes=26
+[2026-12-19 00:15:22.350502] [Worker 3] Task 698: 698 + 1396 = 2094
+[2026-12-19 00:15:22.351205] [Worker 3] SEND TASK_RESULT task=698 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:22.517800] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:22.520495] [Worker 3] DECODE ACK_RESULT task=698 attempt=1 bytes=14
+[2026-12-19 00:15:22.524036] [Worker 3] ACK_RESULT task=698
+[2026-12-19 00:15:22.527208] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:22.529285] [Worker 3] DECODE TASK_DISPATCH task=702 attempt=1 bytes=26
+[2026-12-19 00:15:22.531851] [Worker 3] Task 702: 702 + 1404 = 2106
+[2026-12-19 00:15:22.534241] [Worker 3] SEND TASK_RESULT task=702 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:22.701569] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:22.736543] [Worker 3] DECODE ACK_RESULT task=702 attempt=1 bytes=14
+[2026-12-19 00:15:22.767165] [Worker 3] ACK_RESULT task=702
+[2026-12-19 00:15:22.794272] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:22.801566] [Worker 3] DECODE TASK_DISPATCH task=706 attempt=1 bytes=26
+[2026-12-19 00:15:22.815305] [Worker 3] Task 706: 706 + 1412 = 2118
+[2026-12-19 00:15:22.831994] [Worker 3] SEND TASK_RESULT task=706 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:23.020977] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:23.022611] [Worker 3] DECODE ACK_RESULT task=706 attempt=1 bytes=14
+[2026-12-19 00:15:23.024104] [Worker 3] ACK_RESULT task=706
+[2026-12-19 00:15:23.025596] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:23.030778] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:23.034971] [Worker 3] DECODE TASK_DISPATCH task=710 attempt=1 bytes=26
+[2026-12-19 00:15:23.039882] [Worker 3] Task 710: 710 + 1420 = 2130
+[2026-12-19 00:15:23.043056] [Worker 3] SEND TASK_RESULT task=710 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:23.203751] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:23.212696] [Worker 3] DECODE ACK_RESULT task=710 attempt=1 bytes=14
+[2026-12-19 00:15:23.224986] [Worker 3] ACK_RESULT task=710
+[2026-12-19 00:15:23.230184] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:23.238319] [Worker 3] DECODE TASK_DISPATCH task=714 attempt=1 bytes=26
+[2026-12-19 00:15:23.244948] [Worker 3] Task 714: 714 + 1428 = 2142
+[2026-12-19 00:15:23.246872] [Worker 3] SEND TASK_RESULT task=714 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:23.404386] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:23.416583] [Worker 3] DECODE ACK_RESULT task=714 attempt=1 bytes=14
+[2026-12-19 00:15:23.424343] [Worker 3] ACK_RESULT task=714
+[2026-12-19 00:15:23.427381] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:23.429693] [Worker 3] DECODE TASK_DISPATCH task=718 attempt=1 bytes=26
+[2026-12-19 00:15:23.431738] [Worker 3] Task 718: 718 + 1436 = 2154
+[2026-12-19 00:15:23.433363] [Worker 3] SEND TASK_RESULT task=718 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:23.589630] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:23.604039] [Worker 3] DECODE ACK_RESULT task=718 attempt=1 bytes=14
+[2026-12-19 00:15:23.607040] [Worker 3] ACK_RESULT task=718
+[2026-12-19 00:15:23.608139] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:23.612756] [Worker 3] DECODE TASK_DISPATCH task=722 attempt=1 bytes=26
+[2026-12-19 00:15:23.621970] [Worker 3] Task 722: 722 + 1444 = 2166
+[2026-12-19 00:15:23.630014] [Worker 3] SEND TASK_RESULT task=722 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:23.815478] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:23.818733] [Worker 3] DECODE ACK_RESULT task=722 attempt=1 bytes=14
+[2026-12-19 00:15:23.820493] [Worker 3] ACK_RESULT task=722
+[2026-12-19 00:15:23.821944] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:23.823464] [Worker 3] DECODE TASK_DISPATCH task=726 attempt=1 bytes=26
+[2026-12-19 00:15:23.824783] [Worker 3] Task 726: 726 + 1452 = 2178
+[2026-12-19 00:15:23.826978] [Worker 3] SEND TASK_RESULT task=726 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:23.983633] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:23.990130] [Worker 3] DECODE ACK_RESULT task=726 attempt=1 bytes=14
+[2026-12-19 00:15:23.992644] [Worker 3] ACK_RESULT task=726
+[2026-12-19 00:15:23.995048] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:23.997701] [Worker 3] DECODE TASK_DISPATCH task=730 attempt=1 bytes=26
+[2026-12-19 00:15:24.000044] [Worker 3] Task 730: 730 + 1460 = 2190
+[2026-12-19 00:15:24.002232] [Worker 3] SEND TASK_RESULT task=730 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:24.161792] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:24.163913] [Worker 3] DECODE ACK_RESULT task=730 attempt=1 bytes=14
+[2026-12-19 00:15:24.164954] [Worker 3] ACK_RESULT task=730
+[2026-12-19 00:15:24.166074] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:24.168182] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:24.175789] [Worker 3] DECODE TASK_DISPATCH task=734 attempt=1 bytes=26
+[2026-12-19 00:15:24.199368] [Worker 3] Task 734: 734 + 1468 = 2202
+[2026-12-19 00:15:24.202812] [Worker 3] SEND TASK_RESULT task=734 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:24.359280] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:24.361507] [Worker 3] DECODE ACK_RESULT task=734 attempt=1 bytes=14
+[2026-12-19 00:15:24.362567] [Worker 3] ACK_RESULT task=734
+[2026-12-19 00:15:24.363787] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:24.365004] [Worker 3] DECODE TASK_DISPATCH task=738 attempt=1 bytes=26
+[2026-12-19 00:15:24.366075] [Worker 3] Task 738: 738 + 1476 = 2214
+[2026-12-19 00:15:24.366877] [Worker 3] SEND TASK_RESULT task=738 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:24.523035] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:24.530891] [Worker 3] DECODE ACK_RESULT task=738 attempt=1 bytes=14
+[2026-12-19 00:15:24.533308] [Worker 3] ACK_RESULT task=738
+[2026-12-19 00:15:24.536931] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:24.538697] [Worker 3] DECODE TASK_DISPATCH task=742 attempt=1 bytes=26
+[2026-12-19 00:15:24.540030] [Worker 3] Task 742: 742 + 1484 = 2226
+[2026-12-19 00:15:24.541058] [Worker 3] SEND TASK_RESULT task=742 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:24.698541] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:24.703684] [Worker 3] DECODE ACK_RESULT task=742 attempt=1 bytes=14
+[2026-12-19 00:15:24.708170] [Worker 3] ACK_RESULT task=742
+[2026-12-19 00:15:24.709370] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:24.711203] [Worker 3] DECODE TASK_DISPATCH task=746 attempt=1 bytes=26
+[2026-12-19 00:15:24.711889] [Worker 3] Task 746: 746 + 1492 = 2238
+[2026-12-19 00:15:24.712519] [Worker 3] SEND TASK_RESULT task=746 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:24.867560] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:24.869651] [Worker 3] DECODE ACK_RESULT task=746 attempt=1 bytes=14
+[2026-12-19 00:15:24.871162] [Worker 3] ACK_RESULT task=746
+[2026-12-19 00:15:24.878466] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:24.884230] [Worker 3] DECODE TASK_DISPATCH task=750 attempt=1 bytes=26
+[2026-12-19 00:15:24.886670] [Worker 3] Task 750: 750 + 1500 = 2250
+[2026-12-19 00:15:24.888095] [Worker 3] SEND TASK_RESULT task=750 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:25.057873] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:25.067232] [Worker 3] DECODE ACK_RESULT task=750 attempt=1 bytes=14
+[2026-12-19 00:15:25.070616] [Worker 3] ACK_RESULT task=750
+[2026-12-19 00:15:25.074523] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:25.082901] [Worker 3] DECODE TASK_DISPATCH task=754 attempt=1 bytes=26
+[2026-12-19 00:15:25.094054] [Worker 3] Task 754: 754 + 1508 = 2262
+[2026-12-19 00:15:25.098823] [Worker 3] SEND TASK_RESULT task=754 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:25.268462] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:25.272835] [Worker 3] DECODE ACK_RESULT task=754 attempt=1 bytes=14
+[2026-12-19 00:15:25.282299] [Worker 3] ACK_RESULT task=754
+[2026-12-19 00:15:25.284657] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:25.287483] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:25.289678] [Worker 3] DECODE TASK_DISPATCH task=758 attempt=1 bytes=26
+[2026-12-19 00:15:25.293214] [Worker 3] Task 758: 758 + 1516 = 2274
+[2026-12-19 00:15:25.295532] [Worker 3] SEND TASK_RESULT task=758 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:25.453000] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:25.465665] [Worker 3] DECODE ACK_RESULT task=758 attempt=1 bytes=14
+[2026-12-19 00:15:25.472167] [Worker 3] ACK_RESULT task=758
+[2026-12-19 00:15:25.477666] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:25.479992] [Worker 3] DECODE TASK_DISPATCH task=762 attempt=1 bytes=26
+[2026-12-19 00:15:25.482310] [Worker 3] Task 762: 762 + 1524 = 2286
+[2026-12-19 00:15:25.484503] [Worker 3] SEND TASK_RESULT task=762 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:25.647084] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:25.650947] [Worker 3] DECODE ACK_RESULT task=762 attempt=1 bytes=14
+[2026-12-19 00:15:25.654536] [Worker 3] ACK_RESULT task=762
+[2026-12-19 00:15:25.659057] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:25.660682] [Worker 3] DECODE TASK_DISPATCH task=766 attempt=1 bytes=26
+[2026-12-19 00:15:25.662084] [Worker 3] Task 766: 766 + 1532 = 2298
+[2026-12-19 00:15:25.663227] [Worker 3] SEND TASK_RESULT task=766 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:25.819949] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:25.823824] [Worker 3] DECODE ACK_RESULT task=766 attempt=1 bytes=14
+[2026-12-19 00:15:25.828053] [Worker 3] ACK_RESULT task=766
+[2026-12-19 00:15:25.830871] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:25.834415] [Worker 3] DECODE TASK_DISPATCH task=770 attempt=1 bytes=26
+[2026-12-19 00:15:25.837694] [Worker 3] Task 770: 770 + 1540 = 2310
+[2026-12-19 00:15:25.840770] [Worker 3] SEND TASK_RESULT task=770 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:26.007542] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:26.010483] [Worker 3] DECODE ACK_RESULT task=770 attempt=1 bytes=14
+[2026-12-19 00:15:26.012579] [Worker 3] ACK_RESULT task=770
+[2026-12-19 00:15:26.014348] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:26.016010] [Worker 3] DECODE TASK_DISPATCH task=774 attempt=1 bytes=26
+[2026-12-19 00:15:26.017563] [Worker 3] Task 774: 774 + 1548 = 2322
+[2026-12-19 00:15:26.019620] [Worker 3] SEND TASK_RESULT task=774 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:26.176556] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:26.199868] [Worker 3] DECODE ACK_RESULT task=774 attempt=1 bytes=14
+[2026-12-19 00:15:26.203618] [Worker 3] ACK_RESULT task=774
+[2026-12-19 00:15:26.207352] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:26.210743] [Worker 3] DECODE TASK_DISPATCH task=778 attempt=1 bytes=26
+[2026-12-19 00:15:26.214291] [Worker 3] Task 778: 778 + 1556 = 2334
+[2026-12-19 00:15:26.217937] [Worker 3] SEND TASK_RESULT task=778 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:26.391684] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:26.396074] [Worker 3] DECODE ACK_RESULT task=778 attempt=1 bytes=14
+[2026-12-19 00:15:26.398997] [Worker 3] ACK_RESULT task=778
+[2026-12-19 00:15:26.402038] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:26.405116] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:26.407160] [Worker 3] DECODE TASK_DISPATCH task=782 attempt=1 bytes=26
+[2026-12-19 00:15:26.411296] [Worker 3] Task 782: 782 + 1564 = 2346
+[2026-12-19 00:15:26.415167] [Worker 3] SEND TASK_RESULT task=782 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:26.576799] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:26.579654] [Worker 3] DECODE ACK_RESULT task=782 attempt=1 bytes=14
+[2026-12-19 00:15:26.581817] [Worker 3] ACK_RESULT task=782
+[2026-12-19 00:15:26.584256] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:26.586495] [Worker 3] DECODE TASK_DISPATCH task=786 attempt=1 bytes=26
+[2026-12-19 00:15:26.588886] [Worker 3] Task 786: 786 + 1572 = 2358
+[2026-12-19 00:15:26.591963] [Worker 3] SEND TASK_RESULT task=786 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:26.758707] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:26.761043] [Worker 3] DECODE ACK_RESULT task=786 attempt=1 bytes=14
+[2026-12-19 00:15:26.763746] [Worker 3] ACK_RESULT task=786
+[2026-12-19 00:15:26.766203] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:26.768616] [Worker 3] DECODE TASK_DISPATCH task=790 attempt=1 bytes=26
+[2026-12-19 00:15:26.771110] [Worker 3] Task 790: 790 + 1580 = 2370
+[2026-12-19 00:15:26.777463] [Worker 3] SEND TASK_RESULT task=790 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:26.940406] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:26.942207] [Worker 3] DECODE ACK_RESULT task=790 attempt=1 bytes=14
+[2026-12-19 00:15:26.943060] [Worker 3] ACK_RESULT task=790
+[2026-12-19 00:15:26.951504] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:26.952927] [Worker 3] DECODE TASK_DISPATCH task=794 attempt=1 bytes=26
+[2026-12-19 00:15:26.954229] [Worker 3] Task 794: 794 + 1588 = 2382
+[2026-12-19 00:15:26.955422] [Worker 3] SEND TASK_RESULT task=794 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:27.133419] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:27.140038] [Worker 3] DECODE ACK_RESULT task=794 attempt=1 bytes=14
+[2026-12-19 00:15:27.142708] [Worker 3] ACK_RESULT task=794
+[2026-12-19 00:15:27.145433] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:27.148465] [Worker 3] DECODE TASK_DISPATCH task=798 attempt=1 bytes=26
+[2026-12-19 00:15:27.151297] [Worker 3] Task 798: 798 + 1596 = 2394
+[2026-12-19 00:15:27.154190] [Worker 3] SEND TASK_RESULT task=798 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:27.320709] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:27.329346] [Worker 3] DECODE ACK_RESULT task=798 attempt=1 bytes=14
+[2026-12-19 00:15:27.334596] [Worker 3] ACK_RESULT task=798
+[2026-12-19 00:15:27.337591] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:27.339957] [Worker 3] DECODE TASK_DISPATCH task=802 attempt=1 bytes=26
+[2026-12-19 00:15:27.342240] [Worker 3] Task 802: 802 + 1604 = 2406
+[2026-12-19 00:15:27.344451] [Worker 3] SEND TASK_RESULT task=802 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:27.508403] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:27.514201] [Worker 3] DECODE ACK_RESULT task=802 attempt=1 bytes=14
+[2026-12-19 00:15:27.517767] [Worker 3] ACK_RESULT task=802
+[2026-12-19 00:15:27.524022] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:27.528695] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:27.533094] [Worker 3] DECODE TASK_DISPATCH task=806 attempt=1 bytes=26
+[2026-12-19 00:15:27.538117] [Worker 3] Task 806: 806 + 1612 = 2418
+[2026-12-19 00:15:27.542629] [Worker 3] SEND TASK_RESULT task=806 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:27.725532] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:27.738279] [Worker 3] DECODE ACK_RESULT task=806 attempt=1 bytes=14
+[2026-12-19 00:15:27.742192] [Worker 3] ACK_RESULT task=806
+[2026-12-19 00:15:27.743161] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:27.745650] [Worker 3] DECODE TASK_DISPATCH task=810 attempt=1 bytes=26
+[2026-12-19 00:15:27.747488] [Worker 3] Task 810: 810 + 1620 = 2430
+[2026-12-19 00:15:27.749547] [Worker 3] SEND TASK_RESULT task=810 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:27.910737] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:27.915801] [Worker 3] DECODE ACK_RESULT task=810 attempt=1 bytes=14
+[2026-12-19 00:15:27.919911] [Worker 3] ACK_RESULT task=810
+[2026-12-19 00:15:27.923779] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:27.926055] [Worker 3] DECODE TASK_DISPATCH task=814 attempt=1 bytes=26
+[2026-12-19 00:15:27.929512] [Worker 3] Task 814: 814 + 1628 = 2442
+[2026-12-19 00:15:27.932067] [Worker 3] SEND TASK_RESULT task=814 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:28.109438] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:28.112211] [Worker 3] DECODE ACK_RESULT task=814 attempt=1 bytes=14
+[2026-12-19 00:15:28.117510] [Worker 3] ACK_RESULT task=814
+[2026-12-19 00:15:28.121151] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:28.124256] [Worker 3] DECODE TASK_DISPATCH task=818 attempt=1 bytes=26
+[2026-12-19 00:15:28.126748] [Worker 3] Task 818: 818 + 1636 = 2454
+[2026-12-19 00:15:28.128382] [Worker 3] SEND TASK_RESULT task=818 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:28.311000] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:28.322598] [Worker 3] DECODE ACK_RESULT task=818 attempt=1 bytes=14
+[2026-12-19 00:15:28.327343] [Worker 3] ACK_RESULT task=818
+[2026-12-19 00:15:28.330084] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:28.334849] [Worker 3] DECODE TASK_DISPATCH task=822 attempt=1 bytes=26
+[2026-12-19 00:15:28.340098] [Worker 3] Task 822: 822 + 1644 = 2466
+[2026-12-19 00:15:28.342771] [Worker 3] SEND TASK_RESULT task=822 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:28.523325] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:28.529079] [Worker 3] DECODE ACK_RESULT task=822 attempt=1 bytes=14
+[2026-12-19 00:15:28.533342] [Worker 3] ACK_RESULT task=822
+[2026-12-19 00:15:28.535847] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:28.538151] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:28.540786] [Worker 3] DECODE TASK_DISPATCH task=826 attempt=1 bytes=26
+[2026-12-19 00:15:28.542439] [Worker 3] Task 826: 826 + 1652 = 2478
+[2026-12-19 00:15:28.550288] [Worker 3] SEND TASK_RESULT task=826 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:28.711351] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:28.727754] [Worker 3] DECODE ACK_RESULT task=826 attempt=1 bytes=14
+[2026-12-19 00:15:28.733904] [Worker 3] ACK_RESULT task=826
+[2026-12-19 00:15:28.737464] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:28.738855] [Worker 3] DECODE TASK_DISPATCH task=830 attempt=1 bytes=26
+[2026-12-19 00:15:28.744563] [Worker 3] Task 830: 830 + 1660 = 2490
+[2026-12-19 00:15:28.746718] [Worker 3] SEND TASK_RESULT task=830 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:28.914388] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:28.922607] [Worker 3] DECODE ACK_RESULT task=830 attempt=1 bytes=14
+[2026-12-19 00:15:28.929451] [Worker 3] ACK_RESULT task=830
+[2026-12-19 00:15:28.931727] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:28.936168] [Worker 3] DECODE TASK_DISPATCH task=834 attempt=1 bytes=26
+[2026-12-19 00:15:28.938182] [Worker 3] Task 834: 834 + 1668 = 2502
+[2026-12-19 00:15:28.939535] [Worker 3] SEND TASK_RESULT task=834 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:29.109975] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:29.111993] [Worker 3] DECODE ACK_RESULT task=834 attempt=1 bytes=14
+[2026-12-19 00:15:29.115926] [Worker 3] ACK_RESULT task=834
+[2026-12-19 00:15:29.117820] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:29.120203] [Worker 3] DECODE TASK_DISPATCH task=838 attempt=1 bytes=26
+[2026-12-19 00:15:29.123690] [Worker 3] Task 838: 838 + 1676 = 2514
+[2026-12-19 00:15:29.126336] [Worker 3] SEND TASK_RESULT task=838 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:29.287653] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:29.290971] [Worker 3] DECODE ACK_RESULT task=838 attempt=1 bytes=14
+[2026-12-19 00:15:29.295545] [Worker 3] ACK_RESULT task=838
+[2026-12-19 00:15:29.298705] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:29.303137] [Worker 3] DECODE TASK_DISPATCH task=842 attempt=1 bytes=26
+[2026-12-19 00:15:29.305587] [Worker 3] Task 842: 842 + 1684 = 2526
+[2026-12-19 00:15:29.312669] [Worker 3] SEND TASK_RESULT task=842 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:29.505376] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:29.506527] [Worker 3] DECODE ACK_RESULT task=842 attempt=1 bytes=14
+[2026-12-19 00:15:29.507096] [Worker 3] ACK_RESULT task=842
+[2026-12-19 00:15:29.512194] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:29.512945] [Worker 3] DECODE TASK_DISPATCH task=846 attempt=1 bytes=26
+[2026-12-19 00:15:29.514013] [Worker 3] Task 846: 846 + 1692 = 2538
+[2026-12-19 00:15:29.514927] [Worker 3] SEND TASK_RESULT task=846 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:29.670962] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:29.672432] [Worker 3] DECODE ACK_RESULT task=846 attempt=1 bytes=14
+[2026-12-19 00:15:29.673227] [Worker 3] ACK_RESULT task=846
+[2026-12-19 00:15:29.674403] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:29.675870] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:29.679669] [Worker 3] DECODE TASK_DISPATCH task=850 attempt=1 bytes=26
+[2026-12-19 00:15:29.687311] [Worker 3] Task 850: 850 + 1700 = 2550
+[2026-12-19 00:15:29.688559] [Worker 3] SEND TASK_RESULT task=850 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:29.860416] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:29.865589] [Worker 3] DECODE ACK_RESULT task=850 attempt=1 bytes=14
+[2026-12-19 00:15:29.867807] [Worker 3] ACK_RESULT task=850
+[2026-12-19 00:15:29.870924] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:29.872658] [Worker 3] DECODE TASK_DISPATCH task=854 attempt=1 bytes=26
+[2026-12-19 00:15:29.874063] [Worker 3] Task 854: 854 + 1708 = 2562
+[2026-12-19 00:15:29.875515] [Worker 3] SEND TASK_RESULT task=854 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:30.043704] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:30.046940] [Worker 3] DECODE ACK_RESULT task=854 attempt=1 bytes=14
+[2026-12-19 00:15:30.048903] [Worker 3] ACK_RESULT task=854
+[2026-12-19 00:15:30.050999] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:30.053684] [Worker 3] DECODE TASK_DISPATCH task=858 attempt=1 bytes=26
+[2026-12-19 00:15:30.055579] [Worker 3] Task 858: 858 + 1716 = 2574
+[2026-12-19 00:15:30.057370] [Worker 3] SEND TASK_RESULT task=858 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:30.214509] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:30.217435] [Worker 3] DECODE ACK_RESULT task=858 attempt=1 bytes=14
+[2026-12-19 00:15:30.222087] [Worker 3] ACK_RESULT task=858
+[2026-12-19 00:15:30.228434] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:30.232090] [Worker 3] DECODE TASK_DISPATCH task=862 attempt=1 bytes=26
+[2026-12-19 00:15:30.242763] [Worker 3] Task 862: 862 + 1724 = 2586
+[2026-12-19 00:15:30.246121] [Worker 3] SEND TASK_RESULT task=862 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:30.409608] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:30.414136] [Worker 3] DECODE ACK_RESULT task=862 attempt=1 bytes=14
+[2026-12-19 00:15:30.416879] [Worker 3] ACK_RESULT task=862
+[2026-12-19 00:15:30.419049] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:30.420983] [Worker 3] DECODE TASK_DISPATCH task=866 attempt=1 bytes=26
+[2026-12-19 00:15:30.422620] [Worker 3] Task 866: 866 + 1732 = 2598
+[2026-12-19 00:15:30.424094] [Worker 3] SEND TASK_RESULT task=866 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:30.586103] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:30.594620] [Worker 3] DECODE ACK_RESULT task=866 attempt=1 bytes=14
+[2026-12-19 00:15:30.603624] [Worker 3] ACK_RESULT task=866
+[2026-12-19 00:15:30.606390] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:30.609107] [Worker 3] DECODE TASK_DISPATCH task=870 attempt=1 bytes=26
+[2026-12-19 00:15:30.611837] [Worker 3] Task 870: 870 + 1740 = 2610
+[2026-12-19 00:15:30.616703] [Worker 3] SEND TASK_RESULT task=870 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:30.780147] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:30.783651] [Worker 3] DECODE ACK_RESULT task=870 attempt=1 bytes=14
+[2026-12-19 00:15:30.786008] [Worker 3] ACK_RESULT task=870
+[2026-12-19 00:15:30.788061] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:30.791536] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:30.793692] [Worker 3] DECODE TASK_DISPATCH task=874 attempt=1 bytes=26
+[2026-12-19 00:15:30.796071] [Worker 3] Task 874: 874 + 1748 = 2622
+[2026-12-19 00:15:30.802913] [Worker 3] SEND TASK_RESULT task=874 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:30.966359] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:30.971142] [Worker 3] DECODE ACK_RESULT task=874 attempt=1 bytes=14
+[2026-12-19 00:15:30.973806] [Worker 3] ACK_RESULT task=874
+[2026-12-19 00:15:30.978094] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:30.979905] [Worker 3] DECODE TASK_DISPATCH task=878 attempt=1 bytes=26
+[2026-12-19 00:15:30.981305] [Worker 3] Task 878: 878 + 1756 = 2634
+[2026-12-19 00:15:30.982639] [Worker 3] SEND TASK_RESULT task=878 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:31.153386] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:31.159123] [Worker 3] DECODE ACK_RESULT task=878 attempt=1 bytes=14
+[2026-12-19 00:15:31.163313] [Worker 3] ACK_RESULT task=878
+[2026-12-19 00:15:31.171150] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:31.176419] [Worker 3] DECODE TASK_DISPATCH task=882 attempt=1 bytes=26
+[2026-12-19 00:15:31.179295] [Worker 3] Task 882: 882 + 1764 = 2646
+[2026-12-19 00:15:31.180868] [Worker 3] SEND TASK_RESULT task=882 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:31.344508] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:31.347099] [Worker 3] DECODE ACK_RESULT task=882 attempt=1 bytes=14
+[2026-12-19 00:15:31.348888] [Worker 3] ACK_RESULT task=882
+[2026-12-19 00:15:31.350582] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:31.351884] [Worker 3] DECODE TASK_DISPATCH task=886 attempt=1 bytes=26
+[2026-12-19 00:15:31.352877] [Worker 3] Task 886: 886 + 1772 = 2658
+[2026-12-19 00:15:31.353901] [Worker 3] SEND TASK_RESULT task=886 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:31.510306] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:31.512210] [Worker 3] DECODE ACK_RESULT task=886 attempt=1 bytes=14
+[2026-12-19 00:15:31.513786] [Worker 3] ACK_RESULT task=886
+[2026-12-19 00:15:31.515129] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:31.516086] [Worker 3] DECODE TASK_DISPATCH task=890 attempt=1 bytes=26
+[2026-12-19 00:15:31.517231] [Worker 3] Task 890: 890 + 1780 = 2670
+[2026-12-19 00:15:31.518341] [Worker 3] SEND TASK_RESULT task=890 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:31.674308] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:31.676337] [Worker 3] DECODE ACK_RESULT task=890 attempt=1 bytes=14
+[2026-12-19 00:15:31.681081] [Worker 3] ACK_RESULT task=890
+[2026-12-19 00:15:31.685373] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:31.690636] [Worker 3] DECODE TASK_DISPATCH task=894 attempt=1 bytes=26
+[2026-12-19 00:15:31.694945] [Worker 3] Task 894: 894 + 1788 = 2682
+[2026-12-19 00:15:31.696189] [Worker 3] SEND TASK_RESULT task=894 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:31.856731] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:31.881673] [Worker 3] DECODE ACK_RESULT task=894 attempt=1 bytes=14
+[2026-12-19 00:15:31.923832] [Worker 3] ACK_RESULT task=894
+[2026-12-19 00:15:31.947930] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:31.951330] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:31.956127] [Worker 3] DECODE TASK_DISPATCH task=898 attempt=1 bytes=26
+[2026-12-19 00:15:31.958559] [Worker 3] Task 898: 898 + 1796 = 2694
+[2026-12-19 00:15:31.980676] [Worker 3] SEND TASK_RESULT task=898 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:32.176522] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:32.181840] [Worker 3] DECODE ACK_RESULT task=898 attempt=1 bytes=14
+[2026-12-19 00:15:32.189073] [Worker 3] ACK_RESULT task=898
+[2026-12-19 00:15:32.192644] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:32.196907] [Worker 3] DECODE TASK_DISPATCH task=902 attempt=1 bytes=26
+[2026-12-19 00:15:32.199034] [Worker 3] Task 902: 902 + 1804 = 2706
+[2026-12-19 00:15:32.200944] [Worker 3] SEND TASK_RESULT task=902 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:32.365390] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:32.366470] [Worker 3] DECODE ACK_RESULT task=902 attempt=1 bytes=14
+[2026-12-19 00:15:32.367411] [Worker 3] ACK_RESULT task=902
+[2026-12-19 00:15:32.371872] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:32.373333] [Worker 3] DECODE TASK_DISPATCH task=906 attempt=1 bytes=26
+[2026-12-19 00:15:32.374503] [Worker 3] Task 906: 906 + 1812 = 2718
+[2026-12-19 00:15:32.375795] [Worker 3] SEND TASK_RESULT task=906 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:32.535304] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:32.536512] [Worker 3] DECODE ACK_RESULT task=906 attempt=1 bytes=14
+[2026-12-19 00:15:32.538602] [Worker 3] ACK_RESULT task=906
+[2026-12-19 00:15:32.539587] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:32.540310] [Worker 3] DECODE TASK_DISPATCH task=910 attempt=1 bytes=26
+[2026-12-19 00:15:32.541108] [Worker 3] Task 910: 910 + 1820 = 2730
+[2026-12-19 00:15:32.542497] [Worker 3] SEND TASK_RESULT task=910 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:32.696852] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:32.697763] [Worker 3] DECODE ACK_RESULT task=910 attempt=1 bytes=14
+[2026-12-19 00:15:32.698472] [Worker 3] ACK_RESULT task=910
+[2026-12-19 00:15:32.699166] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:32.699736] [Worker 3] DECODE TASK_DISPATCH task=914 attempt=1 bytes=26
+[2026-12-19 00:15:32.700318] [Worker 3] Task 914: 914 + 1828 = 2742
+[2026-12-19 00:15:32.700926] [Worker 3] SEND TASK_RESULT task=914 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:32.861048] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:32.862663] [Worker 3] DECODE ACK_RESULT task=914 attempt=1 bytes=14
+[2026-12-19 00:15:32.863632] [Worker 3] ACK_RESULT task=914
+[2026-12-19 00:15:32.865467] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:32.871183] [Worker 3] DECODE TASK_DISPATCH task=918 attempt=1 bytes=26
+[2026-12-19 00:15:32.873056] [Worker 3] Task 918: 918 + 1836 = 2754
+[2026-12-19 00:15:32.877662] [Worker 3] SEND TASK_RESULT task=918 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:33.053152] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:33.061944] [Worker 3] DECODE ACK_RESULT task=918 attempt=1 bytes=14
+[2026-12-19 00:15:33.064214] [Worker 3] ACK_RESULT task=918
+[2026-12-19 00:15:33.067815] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:33.070027] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:33.072791] [Worker 3] DECODE TASK_DISPATCH task=922 attempt=1 bytes=26
+[2026-12-19 00:15:33.074292] [Worker 3] Task 922: 922 + 1844 = 2766
+[2026-12-19 00:15:33.076021] [Worker 3] SEND TASK_RESULT task=922 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:33.232481] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:33.233775] [Worker 3] DECODE ACK_RESULT task=922 attempt=1 bytes=14
+[2026-12-19 00:15:33.234845] [Worker 3] ACK_RESULT task=922
+[2026-12-19 00:15:33.235573] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:33.236418] [Worker 3] DECODE TASK_DISPATCH task=926 attempt=1 bytes=26
+[2026-12-19 00:15:33.237365] [Worker 3] Task 926: 926 + 1852 = 2778
+[2026-12-19 00:15:33.238247] [Worker 3] SEND TASK_RESULT task=926 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:33.391419] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:33.393634] [Worker 3] DECODE ACK_RESULT task=926 attempt=1 bytes=14
+[2026-12-19 00:15:33.398262] [Worker 3] ACK_RESULT task=926
+[2026-12-19 00:15:33.402015] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:33.404794] [Worker 3] DECODE TASK_DISPATCH task=930 attempt=1 bytes=26
+[2026-12-19 00:15:33.408652] [Worker 3] Task 930: 930 + 1860 = 2790
+[2026-12-19 00:15:33.410802] [Worker 3] SEND TASK_RESULT task=930 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:33.600722] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:33.611925] [Worker 3] DECODE ACK_RESULT task=930 attempt=1 bytes=14
+[2026-12-19 00:15:33.617740] [Worker 3] ACK_RESULT task=930
+[2026-12-19 00:15:33.623263] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:33.629028] [Worker 3] DECODE TASK_DISPATCH task=934 attempt=1 bytes=26
+[2026-12-19 00:15:33.634144] [Worker 3] Task 934: 934 + 1868 = 2802
+[2026-12-19 00:15:33.638188] [Worker 3] SEND TASK_RESULT task=934 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:33.826067] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:33.859259] [Worker 3] DECODE ACK_RESULT task=934 attempt=1 bytes=14
+[2026-12-19 00:15:33.863017] [Worker 3] ACK_RESULT task=934
+[2026-12-19 00:15:33.866100] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:33.871338] [Worker 3] DECODE TASK_DISPATCH task=938 attempt=1 bytes=26
+[2026-12-19 00:15:33.874684] [Worker 3] Task 938: 938 + 1876 = 2814
+[2026-12-19 00:15:33.878882] [Worker 3] SEND TASK_RESULT task=938 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:34.086334] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:34.132539] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:34.133323] [Worker 3] DECODE ACK_RESULT task=938 attempt=1 bytes=14
+[2026-12-19 00:15:34.134000] [Worker 3] ACK_RESULT task=938
+[2026-12-19 00:15:34.135124] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:34.135793] [Worker 3] DECODE TASK_DISPATCH task=942 attempt=1 bytes=26
+[2026-12-19 00:15:34.136381] [Worker 3] Task 942: 942 + 1884 = 2826
+[2026-12-19 00:15:34.136998] [Worker 3] SEND TASK_RESULT task=942 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:34.291726] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:34.294801] [Worker 3] DECODE ACK_RESULT task=942 attempt=1 bytes=14
+[2026-12-19 00:15:34.297976] [Worker 3] ACK_RESULT task=942
+[2026-12-19 00:15:34.301758] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:34.305785] [Worker 3] DECODE TASK_DISPATCH task=946 attempt=1 bytes=26
+[2026-12-19 00:15:34.308809] [Worker 3] Task 946: 946 + 1892 = 2838
+[2026-12-19 00:15:34.313715] [Worker 3] SEND TASK_RESULT task=946 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:34.489227] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:34.494053] [Worker 3] DECODE ACK_RESULT task=946 attempt=1 bytes=14
+[2026-12-19 00:15:34.499045] [Worker 3] ACK_RESULT task=946
+[2026-12-19 00:15:34.506373] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:34.507409] [Worker 3] DECODE TASK_DISPATCH task=950 attempt=1 bytes=26
+[2026-12-19 00:15:34.510648] [Worker 3] Task 950: 950 + 1900 = 2850
+[2026-12-19 00:15:34.511730] [Worker 3] SEND TASK_RESULT task=950 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:34.667989] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:34.671719] [Worker 3] DECODE ACK_RESULT task=950 attempt=1 bytes=14
+[2026-12-19 00:15:34.674679] [Worker 3] ACK_RESULT task=950
+[2026-12-19 00:15:34.677601] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:34.680766] [Worker 3] DECODE TASK_DISPATCH task=954 attempt=1 bytes=26
+[2026-12-19 00:15:34.684513] [Worker 3] Task 954: 954 + 1908 = 2862
+[2026-12-19 00:15:34.690667] [Worker 3] SEND TASK_RESULT task=954 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:34.869530] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:34.872238] [Worker 3] DECODE ACK_RESULT task=954 attempt=1 bytes=14
+[2026-12-19 00:15:34.873407] [Worker 3] ACK_RESULT task=954
+[2026-12-19 00:15:34.874530] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:34.875805] [Worker 3] DECODE TASK_DISPATCH task=958 attempt=1 bytes=26
+[2026-12-19 00:15:34.876922] [Worker 3] Task 958: 958 + 1916 = 2874
+[2026-12-19 00:15:34.878185] [Worker 3] SEND TASK_RESULT task=958 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:35.036132] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:35.038065] [Worker 3] DECODE ACK_RESULT task=958 attempt=1 bytes=14
+[2026-12-19 00:15:35.040200] [Worker 3] ACK_RESULT task=958
+[2026-12-19 00:15:35.043200] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:35.044892] [Worker 3] DECODE TASK_DISPATCH task=962 attempt=1 bytes=26
+[2026-12-19 00:15:35.046544] [Worker 3] Task 962: 962 + 1924 = 2886
+[2026-12-19 00:15:35.050270] [Worker 3] SEND TASK_RESULT task=962 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:35.211946] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:35.214544] [Worker 3] DECODE ACK_RESULT task=962 attempt=1 bytes=14
+[2026-12-19 00:15:35.217211] [Worker 3] ACK_RESULT task=962
+[2026-12-19 00:15:35.220067] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:35.228654] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:35.231719] [Worker 3] DECODE TASK_DISPATCH task=966 attempt=1 bytes=26
+[2026-12-19 00:15:35.234476] [Worker 3] Task 966: 966 + 1932 = 2898
+[2026-12-19 00:15:35.239172] [Worker 3] SEND TASK_RESULT task=966 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:35.403829] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:35.407820] [Worker 3] DECODE ACK_RESULT task=966 attempt=1 bytes=14
+[2026-12-19 00:15:35.409117] [Worker 3] ACK_RESULT task=966
+[2026-12-19 00:15:35.414228] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:35.420660] [Worker 3] DECODE TASK_DISPATCH task=970 attempt=1 bytes=26
+[2026-12-19 00:15:35.425740] [Worker 3] Task 970: 970 + 1940 = 2910
+[2026-12-19 00:15:35.428581] [Worker 3] SEND TASK_RESULT task=970 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:35.594111] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:35.603151] [Worker 3] DECODE ACK_RESULT task=970 attempt=1 bytes=14
+[2026-12-19 00:15:35.612349] [Worker 3] ACK_RESULT task=970
+[2026-12-19 00:15:35.617948] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:35.625823] [Worker 3] DECODE TASK_DISPATCH task=974 attempt=1 bytes=26
+[2026-12-19 00:15:35.628034] [Worker 3] Task 974: 974 + 1948 = 2922
+[2026-12-19 00:15:35.637186] [Worker 3] SEND TASK_RESULT task=974 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:35.800811] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:35.802728] [Worker 3] DECODE ACK_RESULT task=974 attempt=1 bytes=14
+[2026-12-19 00:15:35.803770] [Worker 3] ACK_RESULT task=974
+[2026-12-19 00:15:35.805313] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:35.808539] [Worker 3] DECODE TASK_DISPATCH task=978 attempt=1 bytes=26
+[2026-12-19 00:15:35.813185] [Worker 3] Task 978: 978 + 1956 = 2934
+[2026-12-19 00:15:35.814425] [Worker 3] SEND TASK_RESULT task=978 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:35.979652] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:35.985542] [Worker 3] DECODE ACK_RESULT task=978 attempt=1 bytes=14
+[2026-12-19 00:15:35.987702] [Worker 3] ACK_RESULT task=978
+[2026-12-19 00:15:35.993511] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:35.998823] [Worker 3] DECODE TASK_DISPATCH task=982 attempt=1 bytes=26
+[2026-12-19 00:15:36.012505] [Worker 3] Task 982: 982 + 1964 = 2946
+[2026-12-19 00:15:36.015916] [Worker 3] SEND TASK_RESULT task=982 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:36.178220] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:36.179294] [Worker 3] DECODE ACK_RESULT task=982 attempt=1 bytes=14
+[2026-12-19 00:15:36.180300] [Worker 3] ACK_RESULT task=982
+[2026-12-19 00:15:36.183974] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:36.185044] [Worker 3] DECODE TASK_DISPATCH task=986 attempt=1 bytes=26
+[2026-12-19 00:15:36.186075] [Worker 3] Task 986: 986 + 1972 = 2958
+[2026-12-19 00:15:36.186970] [Worker 3] SEND TASK_RESULT task=986 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:36.347199] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:36.353211] [Worker 3] DECODE ACK_RESULT task=986 attempt=1 bytes=14
+[2026-12-19 00:15:36.355547] [Worker 3] ACK_RESULT task=986
+[2026-12-19 00:15:36.357721] [Worker 3] SEND HEARTBEAT task=0 attempt=0 bytes=18 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:36.359485] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:36.360901] [Worker 3] DECODE TASK_DISPATCH task=990 attempt=1 bytes=26
+[2026-12-19 00:15:36.362274] [Worker 3] Task 990: 990 + 1980 = 2970
+[2026-12-19 00:15:36.363507] [Worker 3] SEND TASK_RESULT task=990 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:36.518064] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:36.522769] [Worker 3] DECODE ACK_RESULT task=990 attempt=1 bytes=14
+[2026-12-19 00:15:36.523489] [Worker 3] ACK_RESULT task=990
+[2026-12-19 00:15:36.524074] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:36.524637] [Worker 3] DECODE TASK_DISPATCH task=994 attempt=1 bytes=26
+[2026-12-19 00:15:36.525996] [Worker 3] Task 994: 994 + 1988 = 2982
+[2026-12-19 00:15:36.526716] [Worker 3] SEND TASK_RESULT task=994 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:36.684406] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:36.686537] [Worker 3] DECODE ACK_RESULT task=994 attempt=1 bytes=14
+[2026-12-19 00:15:36.689347] [Worker 3] ACK_RESULT task=994
+[2026-12-19 00:15:36.693566] [Worker 3] RECV datagram bytes=26 src=server
+[2026-12-19 00:15:36.695634] [Worker 3] DECODE TASK_DISPATCH task=998 attempt=1 bytes=26
+[2026-12-19 00:15:36.699520] [Worker 3] Task 998: 998 + 1996 = 2994
+[2026-12-19 00:15:36.703128] [Worker 3] SEND TASK_RESULT task=998 attempt=1 bytes=22 dest=('10.77.3.1', 5000)
+[2026-12-19 00:15:36.899090] [Worker 3] RECV datagram bytes=14 src=server
+[2026-12-19 00:15:36.901623] [Worker 3] DECODE ACK_RESULT task=998 attempt=1 bytes=14
+[2026-12-19 00:15:36.903568] [Worker 3] ACK_RESULT task=998
+[2026-12-19 00:15:37.006339] [Worker 3] RECV datagram bytes=4 src=server
+[2026-12-19 00:15:37.016635] [Worker 3] RECV STOP
+[2026-12-19 00:15:37.024128] [Worker 3] worker_idle_time_ms=46132.99
