@@ -1,8 +1,0 @@
-$kind: http-request
-description: Authenticated user requests membership in a non-public community. 200
-  request sent; 401 unauthenticated; 404 unavailable; 409 already a member.
-url: http://localhost:5000/api/communities/request/{{communityName}}
-method: POST
-headers:
-  Authorization: Bearer {{token}}
-order: 10000
