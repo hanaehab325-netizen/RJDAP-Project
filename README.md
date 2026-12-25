@@ -1,6 +1,8 @@
 # RJDAP — Reliable Job Dispatch & Aggregation Protocol
 
-Computer Networks Project – Phase 1
+Computer Networks Project – Phase 1 and Phase 2
+
+The sections below retain the Phase 1 prototype documentation and add the Phase 2 reliability implementation and final experimental results. Phase 1 baseline measurements are historical Phase 1 results; Phase 2 measurements are reported separately.
 
 ## Project Overview
 
@@ -37,7 +39,7 @@ The `protocol.py` module defines the message types and provides functions for en
 | Message Type | Value | Description |
 |---|---|---|
 | `WORKER_JOIN`   | 1 | Registers a worker with the server |
-| `HEARTBEAT`     | 2 | Reserved for worker monitoring in Phase 2 |
+| `HEARTBEAT`     | 2 | Introduced for worker liveness monitoring in Phase 2 |
 | `TASK_DISPATCH` | 3 | Sends a task to a worker |
 | `TASK_RESULT`   | 4 | Sends the computed result to the server |
 | `ACK_RESULT`    | 5 | Acknowledges receipt of a result |
@@ -264,9 +266,6 @@ Open the project and type in the ubuntu terminal:
 
 ```bash
 cd ~/RJDAP-Project
-
- then
-
 sudo bash scripts/network.sh setup
 sudo python3 run_experiments.py --scenario all --runs 5 --capture-runs 2
 python3 plot_results.py
@@ -281,17 +280,18 @@ Network impairment scenarios: baseline (none), crash (kill Worker 1 during a tas
 - `results/<scenario>/run_XX/` — server/worker logs and PCAPs for captured runs.
 - `results/seconds.png`, `reassigned.png`, `duplicates.png`, `idle_ms.png` — graphs.
 
-**Phase 2 experimental results (latest successful run: 17 December 2026):** All 20/20 experiments passed, with 1,000/1,000 tasks completed per run. Min/median/max values from `results/summary.csv`:
+**Phase 2 experimental results (runs of 18–19 December 2026):** All 20/20 experiments passed, with 1,000/1,000 tasks completed in every run. The following values are taken from the submitted `results/summary.csv` and are reported as min / median / max across five runs:
 
-| Scenario | Completion time (s): min / median / max | Reassigned: min / median / max | Duplicates: min / median / max |
+| Scenario | Completion time (s): min / median / max | Reassigned: min / median / max | Duplicates dropped: min / median / max |
 |---|---|---|---|
-| Baseline | 0.14 / 0.15 / 0.43 | 0 / 0 / 0 | 0 / 0 / 0 |
-| Worker crash | 5.17 / 5.19 / 5.22 | 1 / 1 / 1 | 0 / 0 / 0 |
-| 10% packet loss | 144.67 / 160.29 / 185.48 | 98 / 112 / 123 | 101 / 126 / 136 |
-| Delayed ACK | 38.09 / 38.18 / 38.22 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Baseline | 15.71 / 17.81 / 21.76 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Worker crash | 16.98 / 17.48 / 18.85 | 1 / 1 / 1 | 0 / 0 / 0 |
+| 10% packet loss | 152.04 / 166.12 / 176.87 | 98 / 111 / 116 | 109 / 119 / 139 |
+| Delayed ACK | 46.10 / 47.60 / 49.98 | 0 / 0 / 0 | 0 / 0 / 10 |
 
-Worker idle time (ms), min/median/max: baseline 506.16 / 571.36 / 1,640.03; packet loss 553,585.81 / 632,184.94 / 681,494.44; delayed ACK 152,181.40 / 152,637.40 / 152,718.88. Crash idle-time measurements are unavailable in the generated summary because the intentionally terminated worker does not produce a complete final idle-time record. This missing metric is reported as unavailable, not zero; it does not affect the 1,000/1,000 task-completion check.
+**Total worker idle time (ms), min / median / max:** baseline 58,776.56 / 66,727.19 / 81,655.37; 10% packet loss 580,252.75 / 649,092.71 / 685,021.64; delayed ACK 179,391.59 / 184,420.65 / 193,953.33. The summary CSV leaves crash idle time unavailable because the intentionally terminated worker does not write a final idle-time record. This is missing measurement data, not zero idle time, and it does not affect task-completion validation.
 
+The `idle_ms.png` graph is calculated separately from the worker logs: it takes the average idle time of the workers that reported a value in each run, then the median across the five runs. Therefore, its crash bar represents the three surviving workers, while the crash `idle_ms` entry in `summary.csv` remains blank because that CSV metric requires all four worker reports.
 ## GitHub Link:
 
 https://github.com/hanaehab325-netizen/RJDAP-Project
