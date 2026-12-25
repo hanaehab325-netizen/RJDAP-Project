@@ -1,0 +1,7 @@
+$kind: http-request
+description: Moderator lists pending users with IDs and usernames. 200; 401; 403.
+url: http://localhost:5000/api/communities/{{communityId}}/requests
+method: GET
+headers:
+  Authorization: Bearer {{token}}
+order: 12000

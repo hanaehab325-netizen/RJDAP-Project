@@ -1,0 +1,7 @@
+$kind: http-request
+description: Moderator rejects a pending request. 200; 401; 403; 404 no pending request.
+url: http://localhost:5000/api/communities/{{communityId}}/requests/{{userId}}
+method: DELETE
+headers:
+  Authorization: Bearer {{token}}
+order: 13000
