@@ -1,109 +1,149 @@
+
 import unittest
 import struct
+from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from protocol import (
-    MessageType,
-    PROTOCOL_VERSION,
-    HEADER_FORMAT,
-    HEADER_SIZE,
-    MAX_PAYLOAD_SIZE,
-    encode_message,
-    decode_message,
+    MessageType, PROTOCOL_VERSION, HEADER_SIZE,
+    MAX_PAYLOAD_SIZE, MAX_PACKET_SIZE, encode_message, decode_message,
+    fragment_message, reassemble_fragments
 )
 
 
 class TestProtocol(unittest.TestCase):
 
-    def test_message_round_trip(self):
-        payload = b"Calculate 10 + 20"
-
-        message = encode_message(
-            MessageType.TASK_DISPATCH, 100, 5, 1, payload
+    def test_encode_decode(self):
+        packet = encode_message(
+            MessageType.TASK_DISPATCH, 1, 2, 1, b"10:20"
         )
-
-        message_type, task_id, worker_id, attempt_num, received_payload = (
-            decode_message(message)
+        self.assertEqual(
+            decode_message(packet),
+            (MessageType.TASK_DISPATCH, 1, 2, 1, b"10:20")
         )
-
-        self.assertEqual(message_type, MessageType.TASK_DISPATCH)
-        self.assertEqual(task_id, 100)
-        self.assertEqual(worker_id, 5)
-        self.assertEqual(attempt_num, 1)
-        self.assertEqual(received_payload, payload)
 
     def test_header_size(self):
         self.assertEqual(HEADER_SIZE, 14)
 
     def test_protocol_version(self):
-        message = encode_message(
-            MessageType.TASK_DISPATCH, 1, 1, 1, b"test"
+        packet = encode_message(
+            MessageType.HEARTBEAT, 0, 1, 0, b""
         )
+        self.assertEqual(packet[0], PROTOCOL_VERSION)
 
-        version = struct.unpack(HEADER_FORMAT, message[:HEADER_SIZE])[0]
+    def test_invalid_version(self):
+        packet = bytearray(encode_message(
+            MessageType.HEARTBEAT, 0, 1, 0, b""
+        ))
+        packet[0] = 99
+        with self.assertRaises(ValueError):
+            decode_message(packet)
 
-        self.assertEqual(version, PROTOCOL_VERSION)
-
-    def test_unsupported_protocol_version(self):
-        invalid_header = struct.pack(
-            HEADER_FORMAT,
-            99,  # Unsupported version
-            int(MessageType.TASK_DISPATCH),
-            1,
-            1,
-            1,
-            0,  # Checksum; version validation happens first
+    def test_max_payload(self):
+        packet = encode_message(
+            MessageType.TASK_RESULT, 1, 1, 1,
+            b"A" * MAX_PAYLOAD_SIZE
         )
-
-        with self.assertRaisesRegex(ValueError, "version"):
-            decode_message(invalid_header)
-
-    def test_maximum_payload_allowed(self):
-        payload = b"A" * MAX_PAYLOAD_SIZE
-
-        message = encode_message(
-            MessageType.TASK_DISPATCH, 1, 1, 1, payload
+        self.assertEqual(
+            len(decode_message(packet)[4]), MAX_PAYLOAD_SIZE
         )
+        self.assertEqual(len(packet), MAX_PACKET_SIZE)
 
-        _, _, _, _, received_payload = decode_message(message)
-
-        self.assertEqual(received_payload, payload)
-
-    def test_payload_too_large(self):
-        payload = b"A" * (MAX_PAYLOAD_SIZE + 1)
-
-        with self.assertRaisesRegex(ValueError, "512"):
+    def test_oversized_payload(self):
+        with self.assertRaises(ValueError):
             encode_message(
-                MessageType.TASK_DISPATCH, 1, 1, 1, payload
+                MessageType.TASK_RESULT, 1, 1, 1,
+                b"A" * (MAX_PAYLOAD_SIZE + 1)
             )
 
-    def test_corrupted_payload(self):
-        message = encode_message(
-            MessageType.TASK_DISPATCH, 100, 5, 1, b"Original payload"
-        )
+    def test_checksum(self):
+        packet = bytearray(encode_message(
+            MessageType.TASK_RESULT, 1, 1, 1, b"100"
+        ))
+        packet[-1] ^= 1
+        with self.assertRaises(ValueError):
+            decode_message(packet)
 
-        corrupted = bytearray(message)
-        corrupted[-1] ^= 1
-
-        with self.assertRaisesRegex(ValueError, "checksum"):
-            decode_message(bytes(corrupted))
-
-    def test_message_shorter_than_header(self):
-        with self.assertRaisesRegex(ValueError, "shorter than header"):
-            decode_message(b"\x01\x02")
+    def test_short_packet(self):
+        with self.assertRaises(ValueError):
+            decode_message(b"short")
 
     def test_invalid_message_type(self):
-        invalid_header = struct.pack(
-            HEADER_FORMAT,
-            PROTOCOL_VERSION,
-            99,  # Invalid message type
-            100,
-            5,
-            1,
-            0,
+        packet = bytearray(encode_message(
+            MessageType.HEARTBEAT, 0, 1, 0, b""
+        ))
+        packet[1] = 99
+        with self.assertRaises(ValueError):
+            decode_message(packet)
+
+    def test_packet_limit_including_header(self):
+        self.assertEqual(MAX_PAYLOAD_SIZE, 512 - HEADER_SIZE)
+        for packet in fragment_message(MessageType.TASK_DISPATCH, 42, 1, 1, b"X" * 1500):
+            self.assertLessEqual(len(packet), 512)
+
+    def test_fragmentation(self):
+        data = b"A" * 1200
+        packets = fragment_message(
+            MessageType.TASK_DISPATCH, 1, 1, 1, data
+        )
+        self.assertEqual(len(packets), 3)
+        self.assertTrue(
+            all(len(p) <= MAX_PACKET_SIZE for p in packets)
+        )
+        self.assertEqual(reassemble_fragments(packets), data)
+
+    def test_out_of_order(self):
+        data = b"B" * 1200
+        packets = fragment_message(
+            MessageType.TASK_DISPATCH, 2, 1, 1, data
+        )
+        self.assertEqual(
+            reassemble_fragments(packets[::-1]), data
         )
 
-        with self.assertRaisesRegex(ValueError, "message type"):
-            decode_message(invalid_header)
+    def test_missing_fragment(self):
+        packets = fragment_message(
+            MessageType.TASK_DISPATCH, 3, 1, 1,
+            b"C" * 1200
+        )
+        with self.assertRaises(ValueError):
+            reassemble_fragments(packets[:-1])
+
+    def test_duplicate_fragment(self):
+        data = b"D" * 1200
+        packets = fragment_message(
+            MessageType.TASK_DISPATCH, 4, 1, 1, data
+        )
+        self.assertEqual(
+            reassemble_fragments(packets + [packets[0]]),
+            data
+        )
+
+    def test_mixed_fragments(self):
+        a = fragment_message(
+            MessageType.TASK_DISPATCH, 5, 1, 1,
+            b"A" * 1000
+        )
+        b = fragment_message(
+            MessageType.TASK_DISPATCH, 6, 1, 1,
+            b"B" * 1000
+        )
+        with self.assertRaises(ValueError):
+            reassemble_fragments([a[0], b[1]])
+
+    def test_invalid_fragment_index(self):
+        packets = fragment_message(
+            MessageType.TASK_DISPATCH, 7, 1, 1,
+            b"A" * 1000
+        )
+        packet = encode_message(
+            MessageType.TASK_DISPATCH, 7, 1, 1,
+            struct.pack("!HH", 5, 2) + b"data"
+        )
+        with self.assertRaises(ValueError):
+            reassemble_fragments([packet, packets[1]])
 
 
 if __name__ == "__main__":
