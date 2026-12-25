@@ -234,6 +234,7 @@ It describes the protocol introduction, architecture, communication flow, finite
 
 Demo video link: https://drive.google.com/file/d/14J9RViATG0GhCXynDOJqFwaoR5SqT8R7/view?usp=sharing
 
+
 ---
 
 # Phase 2 — Reliability and Experimental Evaluation
@@ -264,7 +265,7 @@ Open the project and type in the ubuntu terminal:
 ```bash
 cd ~/RJDAP-Project
 
-Then open a new terminal and type
+ then
 
 sudo bash scripts/network.sh setup
 sudo python3 run_experiments.py --scenario all --runs 5 --capture-runs 2
