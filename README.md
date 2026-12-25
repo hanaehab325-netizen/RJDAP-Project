@@ -234,6 +234,63 @@ It describes the protocol introduction, architecture, communication flow, finite
 
 Demo video link: https://drive.google.com/file/d/14J9RViATG0GhCXynDOJqFwaoR5SqT8R7/view?usp=sharing
 
-## GitHub Link that has all the files except for the logs/
+---
+
+# Phase 2 — Reliability and Experimental Evaluation
+
+## Additional Project Files
+
+- `run_experiments.py` — Linux namespace experiment runner.
+- `plot_results.py` — creates performance graphs.
+- `scripts/network.sh` — configures and cleans network namespaces.
+- `scripts/decode_pcap.py` — interprets captured RJDAP datagrams.
+- `tests/test_udp_fragments.py`, `tests/test_crash.py` — additional Phase 2 tests.
+
+## Phase 2 Features
+
+Workers send periodic HEARTBEAT packets and retransmit results when ACK_RESULT is missing. The server detects timeouts, reassigns unfinished tasks, and counts each completed Task ID once even if TASK_RESULT is retransmitted. The application supports fragmentation with a four-byte `!HH` metadata prefix; encoded acknowledgments use no fragment prefix. The current packet-size guard limits the RJDAP datagram to 512 bytes.
+
+## Linux and WSL Requirements
+
+Python 3, `iproute2`, `tcpdump` and (for graph generation) `matplotlib`. Execute network experiments in Ubuntu/WSL with sufficient privileges. Do not run multiple experiment runners concurrently.
+
+### Running Experiments on WSL (Ubuntu)
+
+For reliable experiment execution, run the project from the
+Ubuntu filesystem rather than a Windows-mounted directory.
+
+Open the project and type in the ubuntu terminal:
+
+```bash
+cd ~/RJDAP-Project
+
+Then open a new terminal and type
+
+sudo bash scripts/network.sh setup
+sudo python3 run_experiments.py --scenario all --runs 5 --capture-runs 2
+python3 plot_results.py
+```
+
+Network impairment scenarios: baseline (none), crash (kill Worker 1 during a task), loss (`tc netem loss 10%`) and delayed acknowledgments (`tc netem delay 150ms` on server outbound links; this also delays other outbound packets). The run configuration is five repetitions for each scenario and two PCAPs for each scenario.
+
+## Outputs
+
+- `results/raw_measurements.csv` — per-run measurements.
+- `results/summary.csv` — min/median/max measurements.
+- `results/<scenario>/run_XX/` — server/worker logs and PCAPs for captured runs.
+- `results/seconds.png`, `reassigned.png`, `duplicates.png`, `idle_ms.png` — graphs.
+
+**Phase 2 experimental results (latest successful run: 17 December 2026):** All 20/20 experiments passed, with 1,000/1,000 tasks completed per run. Min/median/max values from `results/summary.csv`:
+
+| Scenario | Completion time (s): min / median / max | Reassigned: min / median / max | Duplicates: min / median / max |
+|---|---|---|---|
+| Baseline | 0.14 / 0.15 / 0.43 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Worker crash | 5.17 / 5.19 / 5.22 | 1 / 1 / 1 | 0 / 0 / 0 |
+| 10% packet loss | 144.67 / 160.29 / 185.48 | 98 / 112 / 123 | 101 / 126 / 136 |
+| Delayed ACK | 38.09 / 38.18 / 38.22 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+Worker idle time (ms), min/median/max: baseline 506.16 / 571.36 / 1,640.03; packet loss 553,585.81 / 632,184.94 / 681,494.44; delayed ACK 152,181.40 / 152,637.40 / 152,718.88. Crash idle-time measurements are unavailable in the generated summary because the intentionally terminated worker does not produce a complete final idle-time record. This missing metric is reported as unavailable, not zero; it does not affect the 1,000/1,000 task-completion check.
+
+## GitHub Link:
 
 https://github.com/hanaehab325-netizen/RJDAP-Project
